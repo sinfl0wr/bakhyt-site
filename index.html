@@ -326,21 +326,6 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
 .rv:nth-child(2n) .by{border-color:rgba(247,242,232,.2)}
 .rv .by i{width:36px;height:36px;border-radius:50%;background:var(--em);flex:none;display:grid;place-items:center;color:var(--cream);font:700 16px/1 var(--f-display);font-style:normal}
 
-/* VIDEO */
-.video{background-color:var(--night);color:var(--cream);overflow:hidden;isolation:isolate}
-.video .glow--a{left:50%;top:70%}
-.video .lead{grid-column:1/6;align-self:center}
-.video h2{font-size:var(--s-l);margin-top:20px}
-.video .lead p{margin-top:20px;opacity:.88;max-width:36ch}
-.yt{grid-column:6/13;position:relative;aspect-ratio:16/9;border-radius:28px;overflow:hidden;background:#000;cursor:pointer;border:0;padding:0;box-shadow:0 40px 80px -40px rgba(61,190,132,.45)}
-.yt img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease),opacity .4s;opacity:.85}
-.yt:hover img{transform:scale(1.04);opacity:1}
-.yt .play{position:absolute;left:50%;top:50%;translate:-50% -50%;width:96px;height:96px;border-radius:50%;background:var(--em-l);display:grid;place-items:center;transition:transform .4s var(--ease)}
-.yt .play::before{content:"";position:absolute;inset:0;border-radius:50%;border:3px solid var(--em-l);animation:ring 2.2s ease-out infinite}
-.yt:hover .play{transform:scale(1.08)}
-.yt .play svg{width:30px;height:30px;color:var(--night);margin-left:5px}
-.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-
 /* BOOK */
 .book{background-color:var(--forest);color:var(--cream);overflow:hidden;isolation:isolate;min-height:90svh;display:flex;flex-direction:column;justify-content:center}
 .book .glow--a{left:50%;top:50%}
@@ -459,9 +444,6 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
   .game .cf{flex-direction:column;align-items:stretch}
   .reviews .head{flex-direction:column;align-items:flex-start}
   .reviews .nav{display:none}
-  .video .lead,.yt{grid-column:1/13}
-  .yt{margin-top:32px;border-radius:20px}
-  .yt .play{width:74px;height:74px}
   .book{min-height:0;padding:0}
   .bk{display:block}
   .act{grid-template-columns:1fr;border-radius:0;padding:64px 20px 56px}
@@ -477,7 +459,7 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
   dialog.prog{width:100vw}
 }
 @media (prefers-reduced-motion:reduce){
-  .btn--xl::before,.btn--xl::after,.btn--xl svg,.halo svg,.tag,.free::before,.scrollcue::after,.yt .play::before{animation:none!important}
+  .btn--xl::before,.btn--xl::after,.btn--xl svg,.halo svg,.tag,.free::before,.scrollcue::after{animation:none!important}
 }
 </style>
 </head>
@@ -684,13 +666,6 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
     </div>
   </section>
 
-  <section class="ch video" id="video" data-ink="#F7F2E8" data-bg="#0B1A14">
-    <div class="glow glow--a" aria-hidden="true"></div>
-    <div class="grid">
-      <div class="lead" data-rise><span class="eyebrow" style="color:var(--gold)">YouTube</span><h2>Посмотрите, <em>как я работаю</em></h2><p>Подписывайтесь на мой YouTube: там разборы, эфиры и ответы на ваши вопросы.</p></div>
-      <button class="yt" id="yt" type="button" data-id="NlhRObj4-Nw" aria-label="Смотреть видео на YouTube" data-rise><img src="https://i.ytimg.com/vi/NlhRObj4-Nw/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="currentColor"/></svg></span></button>
-    </div>
-  </section>
 
   <section class="ch book" id="book" data-ink="#F7F2E8" data-bg="#10261D">
     <div class="glow glow--a" aria-hidden="true"></div>
@@ -847,8 +822,6 @@ dlg.addEventListener('close', () => { window.__lenis && window.__lenis.start(); 
   o += '<g id="chipG"><circle r="20" fill="#0B1A14"/><circle r="11" fill="#3DBE84"/></g>';
   $('#board').innerHTML = o; }
 
-/* youtube facade */
-$('#yt').addEventListener('click', function () { if (this.querySelector('iframe')) return; this.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${this.dataset.id}?autoplay=1&rel=0" title="Видео Бахыт Курмановой" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`; });
 
 /* reviews rail: drag + arrows */
 { const rail = $('#rail'); let down = false, sx = 0, sl = 0, moved = false;
