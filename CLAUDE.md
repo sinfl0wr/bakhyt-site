@@ -8,9 +8,9 @@
 - После push проверить: `curl -s https://bakhytkurmanova.pages.dev/?v=$RANDOM | grep "<новая строка>"`.
 
 ## Правила контента
-- На сайте ТОЛЬКО «Курманова», никакого «Амангельды» (кроме неизменяемой ссылки на её Instagram bakhyt.amangeldy в href).
+- На сайте ТОЛЬКО «Курманова», никакого «Амангельды» (кроме неизменяемой ссылки на её Instagram https://www.instagram.com/bakhyt.khanum/ в href).
 - Это ЛИЧНЫЙ сайт Бахыт Курмановой. Фамилия — Курманова (не Амангельды; «Бахыт Курмановой» в родительном). Центр MY SOUL закрыт — никакого MY SOUL, ТОО и адреса центра.
-- Контакты: WhatsApp +7 775 160 06 36, Instagram bakhyt.amangeldy, Telegram-канал https://t.me/+zn1WpLgFfaY3YTNi, почта kurmanovabahit@mail.ru.
+- Контакты: WhatsApp +7 775 160 06 36, Instagram https://www.instagram.com/bakhyt.khanum/, Telegram-канал https://t.me/+zn1WpLgFfaY3YTNi, почта kurmanovabahit@mail.ru.
 - Цены и программы курсов — в index.html (объект `P` в скрипте — программы курсов).
 
 ## Код

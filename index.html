@@ -675,7 +675,7 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
           <span class="eyebrow">Запись</span>
           <h2>Сделайте <em>первый шаг</em></h2>
           <p>Выберите, что вас интересует, и напишите мне в WhatsApp. Сообщение уже будет готово, останется отправить.</p>
-          <div class="alt"><a href="https://www.instagram.com/bakhyt.amangeldy" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/+zn1WpLgFfaY3YTNi" target="_blank" rel="noopener">Telegram-канал</a><a href="tel:+77751600636">+7 775 160 06 36</a></div>
+          <div class="alt"><a href="https://www.instagram.com/bakhyt.khanum/" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/+zn1WpLgFfaY3YTNi" target="_blank" rel="noopener">Telegram-канал</a><a href="tel:+77751600636">+7 775 160 06 36</a></div>
         </div>
         <div class="maker">
           <p class="qq">Что вас интересует?</p>
@@ -713,7 +713,7 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
   <div class="cols">
     <div class="places">
       <a href="https://wa.me/77751600636" target="_blank" rel="noopener">WhatsApp</a><span>+7 775 160 06 36 — запись и вопросы</span>
-      <a href="https://www.instagram.com/bakhyt.amangeldy" target="_blank" rel="noopener">Instagram</a><span>Эфиры и разборы</span>
+      <a href="https://www.instagram.com/bakhyt.khanum/" target="_blank" rel="noopener">Instagram</a><span>Эфиры и разборы</span>
       <a href="https://t.me/+zn1WpLgFfaY3YTNi" target="_blank" rel="noopener">Telegram-канал</a><span>Анонсы, эфиры и наборы в группы</span>
     </div>
     <nav class="links" aria-label="Разделы в подвале">
@@ -739,6 +739,8 @@ const ask = what => `Здравствуйте, Бахыт! Хочу записа
 $$('.req').forEach(a => { a.href = wa(`Здравствуйте, Бахыт! Хочу записаться на консультацию. Мой запрос: ${a.dataset.req.toLowerCase()}. Пишу с сайта.`); a.target = '_blank'; a.rel = 'noopener'; });
 $$('.wa-go').forEach(a => { if (a.dataset.msg) a.href = wa(a.dataset.msg === 'обучение' ? 'Здравствуйте, Бахыт! Хочу узнать про обучение. Пишу с сайта.' : ask(a.dataset.msg)); a.target = '_blank'; a.rel = 'noopener'; });
 $('#mcta').href = wa('Здравствуйте, Бахыт! Хочу записаться на консультацию. Пишу с сайта.');
+$$('.places a[href^="https://wa.me"]').forEach(x => x.href = wa('Здравствуйте, Бахыт! Пишу с сайта.'));
+$$('.game .wa-go').forEach(x => x.href = wa(`Здравствуйте, Бахыт! Хочу узнать подробнее про ${x.dataset.msg}. Пишу с сайта.`));
 const waBtn = $('#waBtn'); let pickV = 'индивидуальную консультацию';
 const setWA = () => { waBtn.href = pickV === 'обучение' ? wa('Здравствуйте, Бахыт! Хочу узнать про обучение. Пишу с сайта.') : wa(ask(pickV)); };
 $('#chips').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; $$('.chip').forEach(x => x.classList.toggle('on', x === b)); pickV = b.dataset.v; setWA(); });
