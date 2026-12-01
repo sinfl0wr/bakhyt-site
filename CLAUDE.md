@@ -1,13 +1,14 @@
 # Личный сайт Бахыт Курмановой
 
-Живой сайт: https://bakhytamangeldy.pages.dev
+Живой сайт: https://bakhytkurmanova.pages.dev
 
 ## Деплой
-- Cloudflare Pages (проект `bakhytamangeldy`) подключён к этому репо: каждый push в `main` сам выкладывается на сайт за ~1 минуту. Ничего больше делать не нужно — ни Chrome, ни zip, ни токенов.
+- Cloudflare Pages (проект `bakhytkurmanova`) подключён к этому репо: каждый push в `main` сам выкладывается на сайт за ~1 минуту. Ничего больше делать не нужно — ни Chrome, ни zip, ни токенов.
 - Коммит: `git -c user.name="sinfl0wr" -c user.email="sinfl0wr@users.noreply.github.com" commit ...` (с личной почтой коммит блокируется).
-- После push проверить: `curl -s https://bakhytamangeldy.pages.dev/?v=$RANDOM | grep "<новая строка>"`.
+- После push проверить: `curl -s https://bakhytkurmanova.pages.dev/?v=$RANDOM | grep "<новая строка>"`.
 
 ## Правила контента
+- На сайте ТОЛЬКО «Курманова», никакого «Амангельды» (кроме неизменяемой ссылки на её Instagram bakhyt.amangeldy в href).
 - Это ЛИЧНЫЙ сайт Бахыт Курмановой. Фамилия — Курманова (не Амангельды; «Бахыт Курмановой» в родительном). Центр MY SOUL закрыт — никакого MY SOUL, ТОО и адреса центра.
 - Контакты: WhatsApp +7 775 160 06 36, Instagram bakhyt.amangeldy, Telegram-канал https://t.me/+zn1WpLgFfaY3YTNi, почта kurmanovabahit@mail.ru.
 - Цены и программы курсов — в index.html (объект `P` в скрипте — программы курсов).
