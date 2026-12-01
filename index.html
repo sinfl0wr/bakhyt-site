@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Бахыт Амангельды — психолог, центр MY SOUL</title>
+<title>Бахыт Курманова — психолог</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#0B1A14">
-<meta name="description" content="Бахыт Амангельды — дипломированный психолог, основатель психологического центра MY SOUL в Астане. Системные расстановки, терапия травм детства и рода, обучение психологов.">
-<meta property="og:title" content="Бахыт Амангельды — психолог, центр MY SOUL">
+<meta name="description" content="Бахыт Курманова — дипломированный психолог, 13 лет практики. Системные расстановки, терапия травм детства и рода, обучение психологов. Астана.">
+<meta property="og:title" content="Бахыт Курманова — психолог">
 <meta property="og:description" content="Исцеление травм детства и рода. Консультации, расстановки, обучение и авторские игры. Астана.">
 <meta property="og:image" content="assets/photo.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,8 +17,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE: тёплый, спокойный, уверенный — голос психолога, который прошёл через следствие и пришёл к исцелению.
-   IDEA: расстановка = созвездие рода. Страница — путь от боли, которая идёт по линии рода, к свету «ради будущих поколений».
-   COLOUR and TYPE: изумруд MY SOUL на глубоком лесном фоне + крем и тёплое золото, зерно плёнки, свечение; Cormorant Garamond + Manrope.
+   IDEA (личный сайт Бахыт Курмановой): расстановка = созвездие рода. Страница — путь от боли, которая идёт по линии рода, к свету «ради будущих поколений».
+   COLOUR and TYPE: изумруд на глубоком лесном фоне + крем и тёплое золото, зерно плёнки, свечение; Cormorant Garamond + Manrope.
    LAYOUT: полноэкранные цветные главы на одной 12-колоночной сетке, как у MyTeam. */
 :root{
   --night:#0B1A14; --forest:#10261D; --deep:#0E3B2A; --em:#028751; --em-l:#3DBE84; --cream:#F7F2E8; --sand:#ECE4D3; --gold:#D4AE6A; --gold-d:#7E5F26; --ink:#13241C; --pain:#C8553D;
@@ -77,8 +77,9 @@ strong{font-weight:800}
 .hdr{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;gap:24px;height:68px;padding:0 var(--m);color:var(--hdr-ink,var(--cream));transition:color .3s,background .3s;pointer-events:none}
 .hdr>*{pointer-events:auto}
 .hdr.is-solid{background-color:var(--hdr-bg);background-image:var(--grain)}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 20px/1 var(--f-display);letter-spacing:.06em}
-.brand svg{width:34px;height:29px;color:var(--hdr-mark,var(--em-l))}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 25px/1 var(--f-display);letter-spacing:0}
+.brand em{font-style:italic;font-weight:500}
+.brand svg{width:16px;height:16px;color:var(--hdr-mark,var(--em-l))}
 .hdr nav{display:flex;gap:22px;margin-left:auto;opacity:0;transform:translateY(-6px);transition:opacity .35s,transform .35s}
 .hdr.is-solid nav{opacity:1;transform:none}
 .hdr nav a{font:600 15px/1 var(--f-text);text-decoration:none;padding:8px 0;position:relative}
@@ -113,7 +114,7 @@ strong{font-weight:800}
 .promise{display:block;font:600 clamp(22px,1.9vw,30px)/1.1 var(--f-display);font-style:italic;color:var(--cream)}
 .promise b{font-style:normal;color:var(--gold);font-weight:700}
 .me{position:absolute;right:clamp(0px,4vw,80px);bottom:0;height:min(92%,900px);aspect-ratio:848/1149;z-index:1;will-change:transform}
-.me img{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;-webkit-mask-image:linear-gradient(#000 82%,transparent 100%);mask-image:linear-gradient(#000 82%,transparent 100%)}
+.me img{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;-webkit-mask-image:linear-gradient(#000 80%,transparent 100%),linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(#000 80%,transparent 100%),linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-composite:intersect}
 .halo{position:absolute;left:50%;top:21%;width:118%;aspect-ratio:1;translate:-50% -50%;pointer-events:none}
 .halo svg{width:100%;height:100%;overflow:visible;animation:spin 60s linear infinite}
 @keyframes spin{to{rotate:360deg}}
@@ -179,8 +180,9 @@ strong{font-weight:800}
 .help h2{font-size:var(--s-l);max-width:12ch}
 .help .head p{max-width:36ch;opacity:.85}
 .reqs{grid-column:1/13;list-style:none;padding:0;margin:clamp(40px,5vw,72px) 0 0;counter-reset:r}
-.req{position:relative;display:grid;grid-template-columns:90px minmax(0,1fr) minmax(0,1fr) 56px;gap:var(--gap);align-items:center;padding:26px 0;border-top:1px solid rgba(247,242,232,.22);cursor:default;isolation:isolate}
-.req:last-child{border-bottom:1px solid rgba(247,242,232,.22)}
+.req{position:relative;display:grid;grid-template-columns:90px minmax(0,1fr) minmax(0,1fr) 56px;gap:var(--gap);align-items:center;padding:26px 0;border-top:1px solid rgba(247,242,232,.22);cursor:pointer;isolation:isolate;text-decoration:none;color:inherit}
+.reqs li:last-child .req{border-bottom:1px solid rgba(247,242,232,.22)}
+.req:active::before{transform:scaleY(1)}
 .req::before{content:"";position:absolute;inset:0 calc(var(--m)*-1);background:var(--em);transform:scaleY(0);transform-origin:bottom;transition:transform .45s var(--ease);z-index:-1}
 @media (hover:hover){.req:hover::before{transform:scaleY(1)}.req:hover .ar{transform:rotate(-45deg);background:var(--cream);color:var(--em)}}
 .req .n{font:600 26px/1 var(--f-display);font-style:italic;color:var(--gold)}
@@ -311,10 +313,10 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
 .reviews .nav button:active{transform:scale(.94)}
 .reviews .nav svg{width:20px;height:20px}
 .reviews .nav button:first-child svg{rotate:180deg}
-.rail{display:flex;gap:var(--gap);margin:clamp(40px,5vw,64px) calc(var(--m)*-1) 0;padding:6px var(--m) 20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab;overscroll-behavior-x:contain}
+.rail{display:flex;gap:var(--gap);margin:clamp(40px,5vw,64px) calc(var(--m)*-1) 0;padding:6px var(--m) 20px;scroll-padding-inline:var(--m);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab;overscroll-behavior-x:contain}
 .rail::-webkit-scrollbar{display:none}
 .rail.drag{cursor:grabbing;scroll-snap-type:none}
-.rv{flex:0 0 min(440px,82vw);scroll-snap-align:start;display:flex;flex-direction:column;gap:18px;padding:clamp(26px,2.6vw,38px);border-radius:28px;background:var(--cream);box-shadow:0 24px 40px -32px rgba(14,59,42,.5);user-select:none}
+.rv{margin:0;flex:0 0 min(440px,82vw);scroll-snap-align:start;display:flex;flex-direction:column;gap:18px;padding:clamp(26px,2.6vw,38px);border-radius:28px;background:var(--cream);box-shadow:0 24px 40px -32px rgba(14,59,42,.5);user-select:none}
 .rv:nth-child(2n){background:var(--night);color:var(--cream)}
 .rv .q{font:700 90px/.5 var(--f-display);color:var(--em);height:36px}
 .rv:nth-child(2n) .q{color:var(--gold)}
@@ -370,7 +372,8 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
 /* FOOTER */
 .foot{position:relative;isolation:isolate;background-color:var(--night);color:var(--cream);padding:clamp(56px,6vw,96px) var(--m) 32px;min-height:80svh;display:flex;flex-direction:column}
 .foot::after{content:"";position:absolute;left:0;right:0;bottom:0;height:140px;z-index:-1;pointer-events:none;background:linear-gradient(rgba(28,42,35,0),#1C2A23 85%)}
-.word{font:600 clamp(80px,19vw,380px)/.8 var(--f-display);letter-spacing:-.02em;white-space:nowrap;display:flex;align-items:flex-end;gap:.08em}
+.word{font:600 clamp(72px,13.5vw,260px)/.86 var(--f-display);letter-spacing:-.02em;white-space:nowrap;display:flex;flex-direction:column}
+.word span:last-child{padding-left:.5em}
 .word svg{width:.82em;height:.7em;flex:none;color:var(--em-l);margin-bottom:.06em}
 .word em{font-style:italic;font-weight:500;color:var(--em-l)}
 .foot .cols{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);margin-top:72px}
@@ -407,8 +410,9 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
   .hero .eyebrow{order:1}.hero h1{order:2}.me{order:3}.hero-sub{order:4}.hero-act{order:5}
   .hero h1{font-size:min(13vw,76px);margin-top:14px}
   .hero h1 .ln:nth-child(2){padding-left:.4em}
-  .me{position:relative;right:auto;bottom:auto;height:auto;width:min(78vw,380px,calc(var(--svh,100svh)*.36));align-self:center;margin:auto 0 0;aspect-ratio:848/1000;overflow:hidden}
-  .me img{-webkit-mask-image:linear-gradient(#000 70%,transparent 100%);mask-image:linear-gradient(#000 70%,transparent 100%)}
+  .me{position:relative;right:auto;bottom:auto;height:auto;width:min(74vw,360px,calc(var(--svh,100svh)*.31));align-self:center;margin:auto 0 0;aspect-ratio:848/1149}
+  .me img{position:relative}
+  .nsaf .panel{padding-bottom:calc(96px + var(--sab,env(safe-area-inset-bottom)))}
   .tag{display:none}
   .hero-sub{margin:0;margin-top:-6px;font-size:var(--s-t)}
   .hero-act{margin-top:18px;flex-direction:column;align-items:stretch;gap:12px}
@@ -428,10 +432,12 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
   .rod .ph{position:relative;top:auto;translate:none;opacity:1}
   .rod .ph small{margin-top:12px;font-size:var(--s-t)}
   .help .head{flex-direction:column;align-items:flex-start;gap:16px}
-  .req{grid-template-columns:44px 1fr;gap:4px 12px;padding:20px 0}
-  .req .n{font-size:22px;grid-row:1/3;align-self:start;padding-top:4px}
-  .req h3{font-size:27px}
-  .req .ar{display:none}
+  .req{grid-template-columns:36px minmax(0,1fr) 40px;gap:4px 12px;padding:20px 0}
+  .req .n{font-size:22px;grid-row:1/3;grid-column:1;align-self:start;padding-top:4px}
+  .req h3{font-size:27px;grid-column:2}
+  .req p{grid-column:2}
+  .req .ar{grid-column:3;grid-row:1/3;width:40px;height:40px}
+  .req .ar svg{width:16px;height:16px}
   .therapy .lead,.therapy .intro,.learn .lead,.learn .intro{grid-column:1/13}
   .therapy .intro,.learn .intro{margin-top:16px}
   .cards{grid-template-columns:1fr}
@@ -464,7 +470,8 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
   .foot .cols{margin-top:36px}
   .foot .links{margin-top:28px}
   .foot .org{margin-top:28px}
-  .word{font-size:clamp(60px,18vw,180px)}
+  .word{font-size:clamp(54px,16.5vw,140px)}
+  .word span:last-child{padding-left:.25em}
   .legal{padding-top:48px;flex-direction:column;gap:10px}
   .tree .lbl{display:none}
   dialog.prog{width:100vw}
@@ -476,7 +483,6 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="mark" viewBox="0 0 696 590"><path fill="currentColor" fill-rule="evenodd" d="M685 323 676 315 663 309 645 308 637 310 409 450 397 464 392 479 392 551 394 559 403 574 413 582 430 588 658 588 666 586 681 577 689 567 695 550 695 345 693 337ZM10 323 4 332 0 345 0 551 7 569 14 577 29 586 38 588 266 588 284 581 292 574 301 559 303 550 303 479 298 464 286 450 58 310 50 308 32 309 19 315ZM0 37 0 160 3 170 11 183 321 400 339 408 356 408 371 402 666 197 684 183 693 168 695 159 694 32 688 19 681 11 666 2 658 0 640 1 627 7 370 182 353 188 337 187 325 182 93 24 58 2 50 0 37 0 19 7 7 19Z"/></symbol>
   <symbol id="star" viewBox="-50 -50 100 100"><path d="M0-50 C3-10 10-3 50 0 C10 3 3 10 0 50 C-3 10-10 3-50 0 C-10-3-3-10 0-50Z" fill="currentColor"/></symbol>
   <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h13M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4"/></symbol>
   <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></symbol>
@@ -488,7 +494,7 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
 <script>if(/CriOS|FxiOS|EdgiOS|OPiOS|YaBrowser|GSA\//.test(navigator.userAgent))document.documentElement.classList.add('nsaf')</script>
 <div class="tbar" id="tbar" aria-hidden="true"></div>
 <header class="hdr" id="hdr">
-  <a class="brand" href="#top" aria-label="MY SOUL — наверх"><svg aria-hidden="true"><use href="#mark"/></svg>MY SOUL</a>
+  <a class="brand" href="#top" aria-label="Бахыт Курманова — наверх"><svg aria-hidden="true"><use href="#star"/></svg>Бахыт <em>Курманова</em></a>
   <nav aria-label="Разделы">
     <a href="#me">Обо мне</a><a href="#help">Запросы</a><a href="#therapy">Терапия</a><a href="#learn">Обучение</a><a href="#games">Игры</a><a href="#reviews">Отзывы</a>
   </nav>
@@ -496,21 +502,21 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
 </header>
 
 <main id="top">
-  <section class="hero" data-ink="#F7F2E8" data-bg="#0B1A14" aria-label="Бахыт Амангельды">
+  <section class="hero" data-ink="#F7F2E8" data-bg="#0B1A14" aria-label="Бахыт Курманова">
     <div class="panel" id="panel">
       <div class="glow glow--a" aria-hidden="true"></div>
       <div class="glow glow--b" aria-hidden="true"></div>
       <svg class="stars" id="stars" aria-hidden="true"></svg>
       <div class="me" id="me">
         <div class="halo" aria-hidden="true"><svg viewBox="-100 -100 200 200"><circle r="92"/><circle r="74" style="stroke-dasharray:2 6"/><circle class="sat" cx="0" cy="-92" r="3.2"/><circle class="sat" cx="65" cy="65" r="2.2"/></svg></div>
-        <img src="assets/portrait.webp" srcset="assets/portrait-520.webp 520w, assets/portrait.webp 848w" sizes="(max-width:900px) 78vw, 40vw" width="848" height="1280" alt="Бахыт Амангельды, психолог, в белой рубашке">
-        <div class="tag tag--a"><b>12+ лет</b><span>в психологии</span></div>
-        <div class="tag tag--b"><b>MY SOUL</b><span>основатель центра</span></div>
+        <img src="assets/portrait.webp" srcset="assets/portrait-520.webp 520w, assets/portrait.webp 848w" sizes="(max-width:900px) 78vw, 40vw" width="848" height="1280" alt="Бахыт Курманова, психолог, в белой рубашке">
+        <div class="tag tag--a"><b>13 лет</b><span>в психологии</span></div>
+        <div class="tag tag--b"><b>18 лет</b><span>в системе МВД</span></div>
       </div>
       <div class="hero-col">
-        <span class="eyebrow">Бахыт Амангельды · психолог</span>
+        <span class="eyebrow">Бахыт Курманова · психолог</span>
         <h1><span class="ln"><span>Ради себя</span></span><span class="ln"><span>и будущих поколений</span></span></h1>
-        <p class="hero-sub">Помогаю исцелить травмы детства и рода, <br class="dx">которые <em>передаются из поколения в поколение</em>, <br class="dx">и <strong>изменить жизнь к лучшему</strong>.</p>
+        <p class="hero-sub">13 лет помогаю тем, кто застрял <em>в боли, долге <br class="dx">и выживании</em>, прийти <strong>к осознанности и мудрости</strong>.</p>
         <div class="hero-act"><a class="btn btn--xl mag" href="#book"><span>Записаться</span> <svg aria-hidden="true"><use href="#arrow"/></svg></a><span class="promise">Первые <b>15 минут</b><br class="dx"> консультации — бесплатно</span></div>
       </div>
       <span class="scrollcue" aria-hidden="true"></span>
@@ -522,12 +528,12 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
       <div class="txt">
         <span class="eyebrow" data-rise>Обо мне</span>
         <h2 data-rise>Друзья, <em>приветствую вас!</em></h2>
-        <p class="statement" id="statement" data-lines="Меня зовут Бахыт Амангельды. / Я дипломированный психолог / и основатель центра *MY SOUL*.|В прошлом — сотрудник следствия, / *подполковник в отставке.*">Меня зовут Бахыт Амангельды. Я дипломированный психолог и основатель центра MY SOUL. В прошлом — сотрудник следствия, подполковник в отставке.</p>
+        <p class="statement" id="statement" data-lines="Меня зовут Бахыт Курманова. / Я дипломированный психолог / с *13-летней практикой*.|В прошлом — сотрудник следствия, / *подполковник в отставке.*">Меня зовут Бахыт Курманова. Я дипломированный психолог с 13-летней практикой. В прошлом — сотрудник следствия, подполковник в отставке.</p>
         <p class="after" data-rise>Уже много лет боль моего народа и травмы, которые <em>передаются из поколения в поколение</em>, не оставляют меня равнодушной. Я всеми силами помогаю клиентам <strong>изменить жизнь к лучшему</strong>.</p>
       </div>
-      <div class="arch" id="arch"><img src="assets/photo.webp" width="900" height="1358" alt="Бахыт Амангельды" loading="lazy"><span class="sign">ради себя и будущих поколений</span></div>
+      <div class="arch" id="arch"><img src="assets/photo.webp" width="900" height="1358" alt="Бахыт Курманова" loading="lazy"><span class="sign">ради себя и будущих поколений</span></div>
       <div class="facts" data-stagger>
-        <div class="fact"><b data-count="12">12<small>+</small></b><span>лет в психологии</span></div>
+        <div class="fact"><b data-count="13">13</b><span>лет в психологии</span></div>
         <div class="fact"><b data-count="18">18</b><span>лет в системе МВД</span></div>
         <div class="fact"><b data-count="60">60</b><span>часов классической терапии заменяет 1 расстановка</span></div>
       </div>
@@ -560,15 +566,15 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
   <section class="ch help" id="help" data-ink="#F7F2E8" data-bg="#0E3B2A">
     <div class="glow glow--b" aria-hidden="true"></div>
     <div class="grid">
-      <div class="head" data-rise><h2>С чем можно <em>обратиться</em></h2><p>Семь направлений, с которыми ко мне приходят чаще всего. Узнали своё — запишитесь, разберём ваш запрос.</p></div>
+      <div class="head" data-rise><h2>С чем можно <em>обратиться</em></h2><p>Семь направлений, с которыми ко мне приходят чаще всего. Нажмите на своё — откроется WhatsApp с готовым сообщением.</p></div>
       <ol class="reqs" data-stagger>
-        <li class="req"><span class="n">01</span><h3>Родители и дети</h3><p>Детские обиды и боль, отношения с родителями и своими детьми</p><span class="ar" aria-hidden="true"><svg><use href="#arrow"/></svg></span></li>
-        <li class="req"><span class="n">02</span><h3>Семья</h3><p>Отношения с партнёром и родственниками</p><span class="ar" aria-hidden="true"><svg><use href="#arrow"/></svg></span></li>
-        <li class="req"><span class="n">03</span><h3>Родовые сценарии</h3><p>Родовые кармы и «проклятья»: ранние смерти и трагедии, которые повторяются в роду</p><span class="ar" aria-hidden="true"><svg><use href="#arrow"/></svg></span></li>
-        <li class="req"><span class="n">04</span><h3>Зависимости</h3><p>Алкоголь, наркотики, лудомания, проблемы с весом</p><span class="ar" aria-hidden="true"><svg><use href="#arrow"/></svg></span></li>
-        <li class="req"><span class="n">05</span><h3>Психосоматика</h3><p>Онкология, язва, астма, ДЦП, аутизм</p><span class="ar" aria-hidden="true"><svg><use href="#arrow"/></svg></span></li>
-        <li class="req"><span class="n">06</span><h3>Деньги и долги</h3><p>Нехватка денег, долги, банкротство</p><span class="ar" aria-hidden="true"><svg><use href="#arrow"/></svg></span></li>
-        <li class="req"><span class="n">07</span><h3>Раскрытие дара</h3><p>Понимание своего потенциала и предназначения</p><span class="ar" aria-hidden="true"><svg><use href="#arrow"/></svg></span></li>
+        <li><a class="req wa-go" data-req="Родители и дети" href="https://wa.me/77751600636"><span class="n">01</span><h3>Родители и дети</h3><p>Детские обиды и боль, отношения с родителями и своими детьми</p><span class="ar" aria-hidden="true"><svg><use href="#arrow"/></svg></span></a></li>
+        <li><a class="req wa-go" data-req="Семья" href="https://wa.me/77751600636"><span class="n">02</span><h3>Семья</h3><p>Отношения с партнёром и родственниками</p><span class="ar" aria-hidden="true"><svg><use href="#arrow"/></svg></span></a></li>
+        <li><a class="req wa-go" data-req="Родовые сценарии" href="https://wa.me/77751600636"><span class="n">03</span><h3>Родовые сценарии</h3><p>Родовые кармы и «проклятья»: ранние смерти и трагедии, которые повторяются в роду</p><span class="ar" aria-hidden="true"><svg><use href="#arrow"/></svg></span></a></li>
+        <li><a class="req wa-go" data-req="Зависимости" href="https://wa.me/77751600636"><span class="n">04</span><h3>Зависимости</h3><p>Алкоголь, наркотики, лудомания, проблемы с весом</p><span class="ar" aria-hidden="true"><svg><use href="#arrow"/></svg></span></a></li>
+        <li><a class="req wa-go" data-req="Психосоматика" href="https://wa.me/77751600636"><span class="n">05</span><h3>Психосоматика</h3><p>Онкология, язва, астма, ДЦП, аутизм</p><span class="ar" aria-hidden="true"><svg><use href="#arrow"/></svg></span></a></li>
+        <li><a class="req wa-go" data-req="Деньги и долги" href="https://wa.me/77751600636"><span class="n">06</span><h3>Деньги и долги</h3><p>Нехватка денег, долги, банкротство</p><span class="ar" aria-hidden="true"><svg><use href="#arrow"/></svg></span></a></li>
+        <li><a class="req wa-go" data-req="Раскрытие дара" href="https://wa.me/77751600636"><span class="n">07</span><h3>Раскрытие дара</h3><p>Понимание своего потенциала и предназначения</p><span class="ar" aria-hidden="true"><svg><use href="#arrow"/></svg></span></a></li>
       </ol>
       <div class="cta" data-rise><a class="btn btn--gold mag" href="#book"><span>Разобрать мой запрос</span> <svg aria-hidden="true"><use href="#arrow"/></svg></a><p>Первые 15 минут — бесплатно.</p></div>
     </div>
@@ -584,7 +590,7 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
           <h3>Индивидуальная консультация</h3>
           <p>Диагностика вашего подсознания и передача информации с вашего энергетического поля.</p>
           <div class="meta"><span>1,5 часа</span><span class="free">Первые 15 минут бесплатно</span></div>
-          <div class="cf"><p class="price"><small>Стоимость</small>100 000 ₸</p><a class="btn btn--dark wa-go" data-msg="индивидуальную консультацию" href="https://wa.me/77751600636"><span>Записаться</span> <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+          <div class="cf"><p class="price"><small>Стоимость</small>120 000 ₸</p><a class="btn btn--dark wa-go" data-msg="индивидуальную консультацию" href="https://wa.me/77751600636"><span>Записаться</span> <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
         </article>
         <article class="card card--em">
           <div class="top"><span class="kind">В группе</span><span class="num" aria-hidden="true">02</span></div>
@@ -606,7 +612,6 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
           <p>7 приёмов: микс индивидуальных и групповых работ. Год личного сопровождения психолога.</p>
           <div class="meta"><span>12 месяцев</span><span>Сопровождение 24/7</span></div>
           <div class="cf"><p class="price"><small>Стоимость</small>630 000 ₸</p><a class="btn wa-go" data-msg="пакет терапии" href="https://wa.me/77751600636"><span>Записаться</span> <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
-          <svg class="deco" aria-hidden="true"><use href="#mark"/></svg>
         </article>
       </div>
     </div>
@@ -628,7 +633,7 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
         <article class="course course--hl">
           <span class="no">II</span><span class="kind">Профессия</span>
           <h3>Психолог-практик</h3>
-          <p>Самые эффективные методы психологии в 12 направлениях и авторский метод диагностики подсознания Бахыт Амангельды.</p>
+          <p>Самые эффективные методы психологии в 12 направлениях и авторский метод диагностики подсознания Бахыт Курмановой.</p>
           <div class="meta"><span>6 месяцев, 24 занятия</span><span>1 раз в неделю по 4 часа</span><span>3 супервизии</span></div>
           <div class="acts"><button class="btn btn--line open-prog" data-c="pp" type="button"><span>Программа</span></button><a class="btn btn--gold wa-go" data-msg="курс «Психолог-практик»" href="https://wa.me/77751600636"><span>Записаться</span></a></div>
         </article>
@@ -695,7 +700,7 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
           <span class="eyebrow">Запись</span>
           <h2>Сделайте <em>первый шаг</em></h2>
           <p>Выберите, что вас интересует, и напишите мне в WhatsApp. Сообщение уже будет готово, останется отправить.</p>
-          <div class="alt"><a href="https://www.instagram.com/bakhyt.amangeldy" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/+rNsTwkGcdOcxNjYy" target="_blank" rel="noopener">Telegram-канал</a><a href="tel:+77751600636">+7 775 160 06 36</a></div>
+          <div class="alt"><a href="https://www.instagram.com/bakhyt.amangeldy" target="_blank" rel="noopener">Instagram</a><a href="tel:+77751600636">+7 775 160 06 36</a></div>
         </div>
         <div class="maker">
           <p class="qq">Что вас интересует?</p>
@@ -729,19 +734,18 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
 </dialog>
 
 <footer class="foot" data-ink="#F7F2E8" data-bg="#0B1A14">
-  <div class="word" aria-label="MY SOUL"><svg aria-hidden="true"><use href="#mark"/></svg><span>MY <em>SOUL</em></span></div>
+  <div class="word" aria-label="Бахыт Курманова"><span>Бахыт</span><span><em>Курманова</em></span></div>
   <div class="cols">
     <div class="places">
       <a href="https://wa.me/77751600636" target="_blank" rel="noopener">WhatsApp</a><span>+7 775 160 06 36 — запись и вопросы</span>
-      <a href="https://www.instagram.com/bakhyt.amangeldy" target="_blank" rel="noopener">@bakhyt.amangeldy</a><span>Instagram</span>
-      <a href="https://t.me/+rNsTwkGcdOcxNjYy" target="_blank" rel="noopener">Telegram-канал</a>
+      <a href="https://www.instagram.com/bakhyt.amangeldy" target="_blank" rel="noopener">Instagram</a><span>Эфиры, разборы и анонсы</span>
     </div>
     <nav class="links" aria-label="Разделы в подвале">
       <a href="#me">Обо мне</a><a href="#help">С чем обратиться</a><a href="#therapy">Терапия</a><a href="#learn">Обучение</a><a href="#games">Авторские игры</a><a href="#reviews">Отзывы</a><a href="#book">Запись</a>
     </nav>
-    <div class="org">ТОО «Психологический центр MY SOUL»<br>Казахстан, г. Астана, район Есиль,<br>проспект Улы Дала 84, кв. 369<br><a href="mailto:kurmanovabahit@mail.ru">kurmanovabahit@mail.ru</a></div>
+    <div class="org">Астана, офлайн и онлайн<br><a href="mailto:kurmanovabahit@mail.ru">kurmanovabahit@mail.ru</a></div>
   </div>
-  <div class="legal"><span>© 2026 ТОО «Психологический центр MY SOUL»</span><a href="https://bakhytamangeldy.kz.tilda.ws/privacy" target="_blank" rel="noopener">Политика конфиденциальности</a><a href="#top">Наверх</a></div>
+  <div class="legal"><span>© 2026 Бахыт Курманова</span><a href="#top">Наверх</a></div>
 </footer>
 
 <script src="vendor/gsap.min.js"></script>
@@ -756,6 +760,7 @@ const wa = t => `https://wa.me/${PHONE}?text=${encodeURIComponent(t)}`;
 const ask = what => `Здравствуйте, Бахыт! Хочу записаться на ${what}. Пишу с сайта.`;
 
 /* WhatsApp links with ready text */
+$$('.req').forEach(a => { a.href = wa(`Здравствуйте, Бахыт! Хочу записаться на консультацию. Мой запрос: ${a.dataset.req.toLowerCase()}. Пишу с сайта.`); a.target = '_blank'; a.rel = 'noopener'; });
 $$('.wa-go').forEach(a => { if (a.dataset.msg) a.href = wa(a.dataset.msg === 'обучение' ? 'Здравствуйте, Бахыт! Хочу узнать про обучение. Пишу с сайта.' : ask(a.dataset.msg)); a.target = '_blank'; a.rel = 'noopener'; });
 $('#mcta').href = wa('Здравствуйте, Бахыт! Хочу записаться на консультацию. Пишу с сайта.');
 const waBtn = $('#waBtn'); let pickV = 'индивидуальную консультацию';
@@ -789,7 +794,7 @@ $$('#lines path').forEach(prep); prep($('#pain'));
 
 /* course programs */
 const P = {
-  ttl: { t: 'Терапевтическая трансформация личности', info: ['30 занятий × 4 часа', '1 раз в неделю', 'Офлайн + онлайн сопровождение', 'Ведущая: Бахыт Амангельды', 'Астана', 'Сертификат'], msg: 'курс «Терапевтическая трансформация личности»',
+  ttl: { t: 'Терапевтическая трансформация личности', info: ['30 занятий × 4 часа', '1 раз в неделю', 'Офлайн + онлайн сопровождение', 'Ведущая: Бахыт Курманова', 'Астана', 'Сертификат'], msg: 'курс «Терапевтическая трансформация личности»',
     blocks: [
       ['Блок I. Пробуждение', [['Путь души. Путь героя', 'Метафора пути, стадии трансформации, мифологическая структура'], ['Основы системных порядков по Б. Хеллингеру', 'Вводная групповая расстановка'], ['Треугольник Карпмана', 'Созависимость, нарциссизм. Выход из роли'], ['Совесть, вина и лояльность', 'Противоречие между индивидуальностью и принадлежностью'], ['Я и мои предки. Родовые тени', 'Цинизм, скептицизм, осуждение как маркеры разрыва с родом'], ['Сиблинги, мёртвые, аборты', 'Место мёртвых в поле. Влияние нерождённых на судьбу']]],
       ['Блок II. Выход из матрицы', [['Системные паттерны и лояльности', 'Чему пора сказать «нет». Работа с бессознательными договорами'], ['Выбор жизни', 'Прошлое или будущее. Жизнь или смерть. Идентификация с ушедшими'], ['Связь души, ума и тела', 'Расстановочные работы с частями Я'], ['Мама и папа', 'Глубинная диагностика и восстановление связи'], ['Сепарация', 'Свобода от родительских сценариев. Индивидуализация без отвержения'], ['Трансформация детско-родительской связи', 'Восстановление «потока» любви. От детского восприятия к взрослому']]],
@@ -798,7 +803,7 @@ const P = {
       ['Блок V. Раскрытие потенциала', [['Интересы, таланты, потенциал', 'Расстановка жизненных ресурсов и линий развития'], ['Предназначение и реализация', 'Работа с внутренними разрешениями и внешними ограничениями'], ['Место в мире и профессии', 'Групповая работа на признание ценности своего пути'], ['Законы денег. Денежные сценарии', 'Убеждения, страхи, ограничители. Практика с денежным полем'], ['Деньги рода. Энергия изобилия', 'Как род влияет на материальную реализацию'], ['Выход из долгов, зависимости и дефицита', 'Проработка денежной воронки'], ['Работа с запросами через метафорические карты', ''], ['Выход в трансформацию', '']]]],
     extra: ['Лекции и записи занятий', 'Поддерживающий чат', 'Сертификация'],
     res: ['Обретает самоценность и здоровую самооценку', 'Выстраивает здоровые отношения с близкими', 'Раскрывает свой потенциал и понимает своё предназначение', 'Монетизирует свои интересы и хобби'] },
-  pp: { t: 'Психолог-практик', info: ['24 занятия × 4 часа', '1 раз в неделю', 'Офлайн + онлайн сопровождение', 'Ведущая: Бахыт Амангельды', 'Астана', 'Сертификат'], msg: 'курс «Психолог-практик»',
+  pp: { t: 'Психолог-практик', info: ['24 занятия × 4 часа', '1 раз в неделю', 'Офлайн + онлайн сопровождение', 'Ведущая: Бахыт Курманова', 'Астана', 'Сертификат'], msg: 'курс «Психолог-практик»',
     blocks: [
       ['Блок I. Истоки, понятия, ключевые школы и модели личности', [['История и философия психологии', 'Отличие научной и житейской психологии. Философские корни: Платон, Аристотель, стоики. Фрейд, Юнг, Адлер. 20 ключевых фигур в истории психологии'], ['Что такое личность', 'Личность, характер, темперамент. Психические функции и их расстройства. Неврозы, психозы, расстройства адаптации. Структура и динамика психики'], ['Развитие психики и формирование личности', 'Психосексуальное развитие (Фрейд), психосоциальные стадии (Эриксон), объектные отношения (Малер, Кляйн, Салливан), типы привязанности (Боулби, Эйнсворт), виды травм по Рупперту, уровни организации психики']]],
       ['Блок II. Системная динамика и родовые влияния', [['Родовая психология: порядки любви и динамика поля', 'Законы системной терапии (Хеллингер). Порядки принадлежности, баланса и иерархии. Травмы рода, исключённые, аборты и сиблинги'], ['Родительская фигура как базовое ядро психики', 'Роль матери и отца в формировании идентичности. Дефициты и нарушения. Влияние родительских сценариев'], ['Механизмы защиты и выживания', 'Первичные и вторичные защиты. Проекция, вытеснение, регрессия, диссоциация. Стратегии выживания: контроль, угодничество, заморозка']]],
@@ -809,7 +814,7 @@ const P = {
       ['Блок VII. Тетралеммы, деньги и МАК', [['Тетралеммные расстановки и многомерный выбор', 'Метод работы с противоречиями'], ['Деньги и предназначение', 'Деньги как зеркало психики. Расстановочные техники и образы ресурса. Внутренний запрет на успех'], ['МАК-терапия и интеграция курса', '3 практики глубокой МАК-сессии. Итоговая расстановка «Я как психолог-практик». Вручение сертификатов']]]],
     extra: ['Лекции и записи занятий', 'Поддерживающий чат', 'Сертификация', '3 супервизии'],
     res: ['Умеет работать индивидуально', 'Диагностирует подсознание клиента и выстраивает протокол длительной терапии по 12 методам', 'Сохраняет зрелые границы и не «спасает»'] },
-  ras: { t: 'Индивидуальный и групповой расстановщик', info: ['24 занятия × 4 часа', '1 раз в неделю', 'Офлайн + онлайн сопровождение', 'Ведущая: Бахыт Амангельды', 'Астана', 'Сертификат'], msg: 'курс «Индивидуальный и групповой расстановщик»',
+  ras: { t: 'Индивидуальный и групповой расстановщик', info: ['24 занятия × 4 часа', '1 раз в неделю', 'Офлайн + онлайн сопровождение', 'Ведущая: Бахыт Курманова', 'Астана', 'Сертификат'], msg: 'курс «Индивидуальный и групповой расстановщик»',
     blocks: [
       ['Блок I. Сила рода', [['Законы системы. Что лечит поле?', 'Теория поля, переплетения, базовые законы. Практика: вводная расстановка на принадлежность'], ['Мать — канал жизни', 'Связь с телом, симбиоз, отвержение. Практика: «Принятие матери»'], ['Отец и движение в мир', 'Границы, мужская линия, структура. Практика: «Контакт с отцовской силой»'], ['Исключённые фигуры рода', 'Изгнанные, замолчанные, заблокированные фигуры. Практика: «На включение забытых фигур»'], ['Трансгенерационная травма и передача боли', 'Межпоколенческая лояльность, повтор судьбы. Практика: линия времени рода']]],
       ['Блок II. Я и моя целостность', [['Теория расщепления: травма идентичности', 'Травмированное, выжившее и Истинное Я. Практика: расстановка по намерению'], ['Симбиотическая травма и ложное Я', 'Потеря границ, потеря себя в матери. Практика: «Я хочу быть собой»'], ['Выжившие роли: кто управляет моей жизнью?', 'Контролёр, спасатель, угодник, жертва. Практика: «Ложные роли»'], ['Утрата и потерянные части души', 'Травма разрыва, утраты, фрагментации. Практика: возвращение потерянных частей'], ['Контакт с Истинным Я', 'Интеграция чувств, целостность. Практика: «Я хочу чувствовать» + медитация'], ['Эмоциональная травма раннего детства', 'Прерывание эмпатического контакта, отвергнутое Я'], ['Принятие своей боли как ресурс', 'Работа с вытеснением, переход к ресурсу. Практика: «Боль как энергия»']]],
@@ -842,7 +847,7 @@ dlg.addEventListener('close', () => { window.__lenis && window.__lenis.start(); 
   $('#board').innerHTML = o; }
 
 /* youtube facade */
-$('#yt').addEventListener('click', function () { if (this.querySelector('iframe')) return; this.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${this.dataset.id}?autoplay=1&rel=0" title="Видео Бахыт Амангельды" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`; });
+$('#yt').addEventListener('click', function () { if (this.querySelector('iframe')) return; this.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${this.dataset.id}?autoplay=1&rel=0" title="Видео Бахыт Курмановой" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`; });
 
 /* reviews rail: drag + arrows */
 { const rail = $('#rail'); let down = false, sx = 0, sl = 0, moved = false;
@@ -994,7 +999,7 @@ if (window.gsap && window.ScrollTrigger) {
 
   /* footer word rises */
   gsap.timeline({ scrollTrigger: { trigger: '.foot', start: 'top 80%', once: true } })
-    .from('.word span, .word svg', { yPercent: 40, opacity: 0, duration: 1.1, stagger: .1, ease: 'power4.out' })
+    .from('.word span', { yPercent: 40, opacity: 0, duration: 1.1, stagger: .1, ease: 'power4.out' })
     .from('.foot .places>*, .foot .links a, .foot .org, .foot .legal>*', { y: 24, opacity: 0, duration: .7, stagger: .05, ease: 'power3.out' }, .35);
 
   addEventListener('load', () => ScrollTrigger.refresh());
