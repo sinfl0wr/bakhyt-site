@@ -25,7 +25,7 @@
   --m:clamp(16px,2.2vw,32px); --gap:clamp(12px,1.4vw,20px);
   --f-display:"Cormorant Garamond",Georgia,"Times New Roman",serif; --f-text:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
   --s-xl:clamp(52px,8vw,138px); --s-l:clamp(44px,6.2vw,104px); --s-st:clamp(26px,2.5vw,38px); --s-h:22px; --s-b:18px; --s-t:16px; --s-s:14px;
-  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .45 0 0 0 0 .42 1.3 0 0 0 -.55'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --grain:url("assets/grain.webp");
   --ease:cubic-bezier(.2,.7,.1,1);
   color-scheme:dark;
 }
@@ -148,8 +148,10 @@ strong{font-weight:800}
 .fact span{display:block;margin-top:10px;font:600 var(--s-t)/1.4 var(--f-text)}
 .arch{grid-column:9/13;grid-row:1/3;align-self:center;position:relative;border-radius:999px 999px 28px 28px;overflow:hidden;aspect-ratio:3/4.3;background:var(--sand)}
 .arch img{width:100%;height:118%;object-fit:cover;object-position:50% 20%;will-change:transform}
+@supports (animation-timeline: view()){.arch img{animation:archpar linear both;animation-timeline:view()}}
+@keyframes archpar{from{transform:translate3d(0,-12%,0)}to{transform:translate3d(0,0,0)}}
 .arch::after{content:"";position:absolute;inset:12px;border-radius:999px 999px 18px 18px;box-shadow:inset 0 0 0 1px rgba(247,242,232,.7);pointer-events:none}
-.sign{position:absolute;left:-14%;bottom:8%;z-index:2;padding:14px 22px;border-radius:999px;background:var(--em);color:var(--cream);font:600 20px/1.1 var(--f-display);font-style:italic;rotate:-4deg;box-shadow:0 18px 30px rgba(14,59,42,.25)}
+.sign{position:absolute;left:7%;bottom:8%;z-index:2;padding:14px 22px;border-radius:999px;background:var(--em);color:var(--cream);font:600 20px/1.1 var(--f-display);font-style:italic;rotate:-4deg;box-shadow:0 18px 30px rgba(14,59,42,.25)}
 
 /* ROD — constellation, pinned */
 .rod{position:relative;height:100svh;min-height:640px;overflow:hidden;isolation:isolate;background-color:var(--night);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);padding:0 var(--m);align-items:center}
@@ -419,7 +421,6 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
   .about .txt,.facts{grid-column:1/13}
   .arch{grid-column:1/13;grid-row:auto;width:min(78vw,380px);justify-self:center;margin-top:44px}
   .sign{left:6%;bottom:6%;font-size:17px;padding:12px 18px}
-  .arch img{height:100%;will-change:auto}
   .facts{grid-template-columns:1fr;gap:0;margin-top:36px}
   .fact{display:grid;grid-template-columns:84px 1fr;gap:14px;align-items:center;padding:16px 0;border-top:1px solid var(--ink)}
   .fact b{font-size:54px}.fact span{margin:0}
@@ -944,7 +945,7 @@ if (window.gsap && window.ScrollTrigger) {
   $$('[data-count]').forEach(b => { const n = +b.dataset.count, sm = b.querySelector('small'), o = { v: 0 };
     gsap.to(o, { v: n, duration: 1.3, ease: 'power2.out', scrollTrigger: { trigger: b, start: 'top bottom', once: true }, onUpdate: () => { b.firstChild.nodeValue = Math.round(o.v); } });
     b.firstChild.nodeValue = '0'; });
-  if (!mob()) gsap.fromTo('#arch img', { yPercent: -12 }, { yPercent: 0, ease: 'none', scrollTrigger: { trigger: '#arch', start: 'top bottom', end: 'bottom top', scrub: true } });
+  if (!CSS.supports('animation-timeline: view()') && !mob()) gsap.fromTo('#arch img', { yPercent: -12 }, { yPercent: 0, ease: 'none', scrollTrigger: { trigger: '#arch', start: 'top bottom', end: 'bottom top', scrub: true } });
   gsap.from('.sign', { scale: .7, rotate: -10, opacity: 0, duration: .8, ease: 'back.out(1.6)', force3D: true, scrollTrigger: { trigger: '#arch', start: mob() ? 'center bottom' : 'top 60%', once: true } });
 
   /* rod: the constellation */
