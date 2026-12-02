@@ -420,7 +420,7 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
   .arch{grid-column:1/13;grid-row:auto;width:min(78vw,380px);justify-self:center;margin-top:44px}
   .sign{left:6%;bottom:6%;font-size:17px;padding:12px 18px}
   .facts{grid-template-columns:1fr;gap:0;margin-top:36px}
-  .fact{display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:center;padding:16px 0;border-top:1px solid var(--ink)}
+  .fact{display:grid;grid-template-columns:84px 1fr;gap:14px;align-items:center;padding:16px 0;border-top:1px solid var(--ink)}
   .fact b{font-size:54px}.fact span{margin:0}
   .statement .w{display:inline-block}
   .rod{height:auto;min-height:0;display:flex;flex-direction:column;padding:72px var(--m) 80px}
@@ -471,6 +471,8 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
   .tree .youlbl{font-size:44px}
   dialog.prog{width:100vw}
 }
+html .js-rise{transition:opacity .5s ease,transform .6s cubic-bezier(.2,.7,.1,1),background .4s,box-shadow .45s}
+html .js-rise:not(.in){opacity:0;transform:translate3d(0,22px,0)}
 @media (prefers-reduced-motion:reduce){
   .btn--xl::before,.btn--xl::after,.btn--xl svg,.halo svg,.tag,.free::before,.scrollcue::after{animation:none!important}
 }
@@ -929,10 +931,11 @@ if (window.gsap && window.ScrollTrigger) {
   }
 
   /* entrances */
-  /* each element appears when IT reaches the screen, not when its section does: no half-faded blocks while scrolling */
+  /* reveal: IntersectionObserver + CSS transitions (runs off the main thread, fires slightly BEFORE the element enters the screen) */
   const rise = $$('.ch [data-rise], .ch [data-stagger]>*').filter(el => !el.closest('.rail'));
-  gsap.set(rise, { opacity: 0, y: 22 });
-  ScrollTrigger.batch(rise, { start: 'top 94%', once: true, onEnter: b => gsap.to(b, { opacity: 1, y: 0, duration: .55, stagger: .05, ease: 'power2.out', force3D: true, overwrite: true }) });
+  rise.forEach(el => el.classList.add('js-rise'));
+  const rio = new IntersectionObserver(es => { let k = 0; es.forEach(en => { if (!en.isIntersecting) return; en.target.style.transitionDelay = Math.min(k++ * 60, 180) + 'ms'; en.target.classList.add('in'); rio.unobserve(en.target); }); }, { rootMargin: '0px 0px 15% 0px' });
+  rise.forEach(el => rio.observe(el));
 
   /* about: words light up, numbers count, arch parallax */
   if (!mob()) gsap.to('#statement .w', { opacity: 1, stagger: .05, ease: 'none', scrollTrigger: { trigger: '#statement', start: 'top 80%', end: 'bottom 45%', scrub: true } });
@@ -988,8 +991,8 @@ if (window.gsap && window.ScrollTrigger) {
   gsap.from('#rail', { x: 160, duration: 1.4, ease: 'power3.out', scrollTrigger: { trigger: '#rail', start: 'top 85%', once: true } });
 
   /* footer word rises */
-  gsap.timeline({ scrollTrigger: { trigger: '.foot', start: 'top 80%', once: true } })
-    .from('.word span', { yPercent: 40, opacity: 0, duration: 1.1, stagger: .1, ease: 'power4.out' })
+  gsap.timeline({ scrollTrigger: { trigger: '.foot', start: 'top bottom', once: true } })
+    .from('.word span', { yPercent: 30, opacity: 0, duration: .8, stagger: .1, ease: 'power4.out' })
     .from('.foot .places>*, .foot .links a, .foot .org, .foot .legal>*', { y: 24, opacity: 0, duration: .7, stagger: .05, ease: 'power3.out' }, .35);
 
   addEventListener('load', () => ScrollTrigger.refresh());
