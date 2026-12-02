@@ -16,3 +16,6 @@
 ## Код
 - Один `index.html` + `vendor/` (GSAP, ScrollTrigger, Lenis) + `assets/`. Техника и мобильные приёмы — как у MyTeam (sinfl0wr/myteam-site).
 - Проверять мобилку: playwright + /usr/bin/google-chrome, эмуляция iPhone 13, локальный http.server. Егор смотрит в Chrome на айфоне и на маке.
+
+## Обязательно перед правками
+- Прочитать документ проекта claude/mobile-sites-playbook.md — правила плавности на телефоне, особенности айфона и правки Егора по вёрстке. Новые находки дописывать туда же.
