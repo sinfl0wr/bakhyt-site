@@ -173,7 +173,8 @@ strong{font-weight:800}
 
 /* marquee */
 .marquee{background-color:var(--em);color:var(--cream);overflow:hidden;padding:20px 0;white-space:nowrap}
-.marquee .track{display:inline-flex;align-items:center;gap:34px;font:600 var(--s-st)/1 var(--f-display);font-style:italic;will-change:transform}
+.marquee .track{display:inline-flex;align-items:center;gap:34px;font:600 var(--s-st)/1 var(--f-display);font-style:italic;will-change:transform;animation:mq 34s linear infinite}
+@keyframes mq{to{transform:translate3d(-50%,0,0)}}
 .marquee .track svg{width:.6em;height:.6em;color:var(--gold);flex:none}
 
 /* HELP — deep green */
@@ -317,6 +318,8 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
 .reviews .nav button:first-child svg{rotate:180deg}
 .rail{display:flex;gap:var(--gap);margin:clamp(40px,5vw,64px) calc(var(--m)*-1) 0;padding:6px var(--m) 20px;scroll-padding-inline:var(--m);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab;overscroll-behavior-x:contain}
 .rail::-webkit-scrollbar{display:none}
+.rail.js-rail{transition:transform .9s cubic-bezier(.2,.7,.1,1),opacity .6s ease}
+.rail.js-rail:not(.in){transform:translateX(120px);opacity:0}
 .rail.drag{cursor:grabbing;scroll-snap-type:none}
 .rv{margin:0;flex:0 0 min(440px,82vw);scroll-snap-align:start;display:flex;flex-direction:column;gap:18px;padding:clamp(26px,2.6vw,38px);border-radius:28px;background:var(--cream);box-shadow:0 24px 40px -32px rgba(14,59,42,.5);user-select:none}
 .rv:nth-child(2n){background:var(--night);color:var(--cream)}
@@ -463,6 +466,7 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
   .game .cf{flex-direction:column;align-items:stretch}
   .reviews .head{flex-direction:column;align-items:flex-start}
   .reviews .nav{display:none}
+  .rv{box-shadow:inset 0 0 0 1px rgba(19,36,28,.1)}
   .book{min-height:0;padding:0}
   .bk{display:block}
   .act{grid-template-columns:1fr;border-radius:0;padding:64px 20px 56px}
@@ -996,10 +1000,8 @@ if (window.gsap && window.ScrollTrigger) {
     gsap.utils.toArray('.rod .ph').forEach(p => gsap.from(p, { y: 30, opacity: 0, duration: .8, ease: 'power3.out', scrollTrigger: { trigger: p, start: 'top 88%', once: true } }));
   }
 
-  /* marquee reacts to scroll speed */
-  const mq = gsap.to('#track', { xPercent: -50, duration: 30, ease: 'none', repeat: -1 });
-  ScrollTrigger.create({ trigger: '#track', start: 'top bottom', end: 'bottom top', onToggle: self => self.isActive ? mq.resume() : mq.pause() });
-  if (lenis) lenis.on('scroll', ({ velocity }) => gsap.to(mq, { timeScale: 1 + Math.min(Math.abs(velocity) * .25, 5), duration: .3, overwrite: true }));
+  /* marquee: pure CSS animation (runs on the GPU); on desktop it speeds up a little with scroll speed */
+  if (lenis && !mob()) { const a = $('#track').getAnimations()[0]; let last = 1; lenis.on('scroll', ({ velocity }) => { const r = 1 + Math.min(Math.abs(velocity) * .2, 4); if (a && Math.abs(r - last) > .15) { a.playbackRate = r; last = r; } }); }
 
   /* help: rows slide */
   gsap.from('.req .n', { x: -30, opacity: 0, stagger: .06, duration: .7, ease: 'power3.out', scrollTrigger: { trigger: '.reqs', start: 'top 75%', once: true } });
@@ -1010,7 +1012,7 @@ if (window.gsap && window.ScrollTrigger) {
     ScrollTrigger.create({ trigger: '.games', start: 'top bottom', end: 'bottom top', onToggle: s => s.isActive ? ct.resume() : ct.pause() }); }
 
   /* reviews rail drifts in */
-  gsap.from('#rail', { x: 160, duration: 1.4, ease: 'power3.out', scrollTrigger: { trigger: '#rail', start: 'top 85%', once: true } });
+  { const rl = $('#rail'); rl.classList.add('js-rail'); new IntersectionObserver(([e], o) => { if (!e.isIntersecting) return; o.disconnect(); rl.classList.add('in'); }, { rootMargin: '0px 0px 10% 0px' }).observe(rl); }
 
   /* footer word rises */
   gsap.timeline({ scrollTrigger: { trigger: '.foot', start: 'top bottom', once: true } })
