@@ -7,7 +7,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#150E0A">
+<meta name="theme-color" content="#0E0A08">
 <meta name="description" content="Бахыт Курманова — дипломированный психолог, 13 лет практики. Системные расстановки, терапия травм детства и рода, обучение психологов. Астана.">
 <meta property="og:title" content="Бахыт Курманова — психолог">
 <meta property="og:description" content="Исцеление травм детства и рода. Консультации, расстановки, обучение и авторские игры. Астана.">
@@ -21,7 +21,7 @@
    COLOUR and TYPE: изумруд на глубоком лесном фоне + крем и тёплое золото, зерно плёнки, свечение; Cormorant Garamond + Manrope.
    LAYOUT: полноэкранные цветные главы на одной 12-колоночной сетке, как у MyTeam. */
 :root{
-  --night:#150E0A; --forest:#24170F; --deep:#24170F; --em:#7A2232; --em-l:#C9A35C; --cream:#F4ECE1; --sand:#E9DCC9; --gold:#C9A35C; --gold-d:#8A6A2F; --ink:#24170F; --pain:#A8414B;
+  --night:#0E0A08; --forest:#22170F; --deep:#22170F; --em:#6B4A2B; --em-l:#C9A35C; --cream:#F4ECE1; --sand:#E9DCC9; --gold:#C9A35C; --gold-d:#8A6A2F; --ink:#22170F; --pain:#A08048;
   --m:clamp(16px,2.2vw,32px); --gap:clamp(12px,1.4vw,20px);
   --f-display:"Cormorant Garamond",Georgia,"Times New Roman",serif; --f-text:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
   --s-xl:clamp(52px,8vw,138px); --s-l:clamp(44px,6.2vw,104px); --s-st:clamp(26px,2.5vw,38px); --s-h:22px; --s-b:18px; --s-t:16px; --s-s:14px;
@@ -30,7 +30,7 @@
   color-scheme:dark;
 }
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px;-webkit-text-size-adjust:100%;overflow-x:hidden;overscroll-behavior:none;background-color:#150E0A;transition:background-color .2s}
+html{scroll-padding-top:72px;-webkit-text-size-adjust:100%;overflow-x:hidden;overscroll-behavior:none;background-color:#0E0A08;transition:background-color .2s}
 html.lenis,html.lenis body{height:auto}
 .lenis.lenis-smooth{scroll-behavior:auto!important}
 .nsaf .tbar{display:none!important}
@@ -92,7 +92,7 @@ strong{font-weight:800}
 .grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap)}
 .glow{position:absolute;border-radius:50%;pointer-events:none;z-index:-1}
 .panel .glow--a{will-change:transform,opacity}
-.glow--a{width:85vmax;height:85vmax;left:66%;top:56%;translate:-50% -50%;background:radial-gradient(closest-side,rgba(201,163,92,.42),rgba(122,34,50,.12) 55%,transparent 72%)}
+.glow--a{width:85vmax;height:85vmax;left:66%;top:56%;translate:-50% -50%;background:radial-gradient(closest-side,rgba(201,163,92,.42),rgba(107,74,43,.12) 55%,transparent 72%)}
 .glow--b{width:46vmax;height:46vmax;left:8%;top:6%;translate:-50% -50%;background:radial-gradient(closest-side,rgba(201,163,92,.26),transparent 70%)}
 
 /* HERO */
@@ -249,7 +249,7 @@ strong{font-weight:800}
 .course .btn--line{color:var(--cream)}
 .course .btn--line:hover{background:var(--cream)}.course .btn--line:hover span{color:var(--night)}
 .course--hl{background:var(--em);box-shadow:none}
-.course--hl:hover{background:#8C2A3B}
+.course--hl:hover{background:#7A5733}
 .course--hl .meta span::before{background:var(--gold)}
 .badges{grid-column:1/13;margin-top:40px;display:flex;flex-wrap:wrap;gap:10px}
 .badges span{font:600 15px/1 var(--f-text);padding:13px 18px;border-radius:999px;background:rgba(247,242,232,.08)}
@@ -359,7 +359,7 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
 
 /* FOOTER */
 .foot{position:relative;isolation:isolate;background-color:var(--night);color:var(--cream);padding:clamp(56px,6vw,96px) var(--m) 32px;min-height:80svh;display:flex;flex-direction:column}
-.foot::after{content:"";position:absolute;left:0;right:0;bottom:0;height:140px;z-index:-1;pointer-events:none;background:linear-gradient(rgba(28,42,35,0),#24170F 85%)}
+.foot::after{content:"";position:absolute;left:0;right:0;bottom:0;height:140px;z-index:-1;pointer-events:none;background:linear-gradient(rgba(28,42,35,0),#22170F 85%)}
 .word{font:600 clamp(72px,13.5vw,260px)/.86 var(--f-display);letter-spacing:-.02em;white-space:nowrap;display:flex;flex-direction:column}
 .word span:last-child{padding-left:.5em}
 .word svg{width:.82em;height:.7em;flex:none;color:var(--em-l);margin-bottom:.06em}
@@ -508,7 +508,7 @@ html .js-rise:not(.in){opacity:0;transform:translateY(22px)}
 </header>
 
 <main id="top">
-  <section class="hero" data-ink="#F4ECE1" data-bg="#150E0A" aria-label="Бахыт Курманова">
+  <section class="hero" data-ink="#F4ECE1" data-bg="#0E0A08" aria-label="Бахыт Курманова">
     <div class="panel" id="panel">
       <div class="glow glow--a" aria-hidden="true"></div>
       <div class="glow glow--b" aria-hidden="true"></div>
@@ -528,7 +528,7 @@ html .js-rise:not(.in){opacity:0;transform:translateY(22px)}
     </div>
   </section>
 
-  <section class="ch about" id="me" data-ink="#24170F" data-bg="#F4ECE1">
+  <section class="ch about" id="me" data-ink="#22170F" data-bg="#F4ECE1">
     <div class="grid">
       <div class="txt">
         <span class="eyebrow" data-rise>Обо мне</span>
@@ -544,7 +544,7 @@ html .js-rise:not(.in){opacity:0;transform:translateY(22px)}
     </div>
   </section>
 
-  <section class="rod" id="rod" data-ink="#F4ECE1" data-bg="#150E0A" aria-label="Травмы рода">
+  <section class="rod" id="rod" data-ink="#F4ECE1" data-bg="#0E0A08" aria-label="Травмы рода">
     <div class="glow glow--a" aria-hidden="true"></div>
     <div class="words">
       <p class="ph p1">Травмы рода<br>передаются <em>из поколения<br>в поколение</em></p>
@@ -567,7 +567,7 @@ html .js-rise:not(.in){opacity:0;transform:translateY(22px)}
 
   <div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
 
-  <section class="ch help" id="help" data-ink="#F4ECE1" data-bg="#24170F">
+  <section class="ch help" id="help" data-ink="#F4ECE1" data-bg="#22170F">
     <div class="glow glow--b" aria-hidden="true"></div>
     <div class="grid">
       <div class="head" data-rise><h2>С чем можно <em>обратиться</em></h2><p>Семь направлений, с которыми ко мне приходят чаще всего. Нажмите на своё — откроется WhatsApp с готовым сообщением.</p></div>
@@ -584,7 +584,7 @@ html .js-rise:not(.in){opacity:0;transform:translateY(22px)}
     </div>
   </section>
 
-  <section class="ch therapy" id="therapy" data-ink="#24170F" data-bg="#F4ECE1">
+  <section class="ch therapy" id="therapy" data-ink="#22170F" data-bg="#F4ECE1">
     <div class="grid">
       <div class="lead" data-rise><span class="eyebrow">Терапия</span><h2>Форматы <em>работы</em></h2></div>
       <p class="intro" data-rise>Индивидуально, в группе, вдвоём с партнёром или длительным пакетом. Запись — в WhatsApp, кнопка под каждым форматом.</p>
@@ -621,7 +621,7 @@ html .js-rise:not(.in){opacity:0;transform:translateY(22px)}
     </div>
   </section>
 
-  <section class="ch learn" id="learn" data-ink="#F4ECE1" data-bg="#24170F">
+  <section class="ch learn" id="learn" data-ink="#F4ECE1" data-bg="#22170F">
     <div class="glow glow--a" aria-hidden="true"></div>
     <div class="grid">
       <div class="lead" data-rise><span class="eyebrow">Обучение</span><h2>Курсы <em>для психологов</em></h2></div>
@@ -646,7 +646,7 @@ html .js-rise:not(.in){opacity:0;transform:translateY(22px)}
     </div>
   </section>
 
-  <section class="ch games" id="games" data-ink="#F4ECE1" data-bg="#7A2232">
+  <section class="ch games" id="games" data-ink="#F4ECE1" data-bg="#6B4A2B">
     <div class="grid">
       <div class="lead" data-rise><span class="eyebrow">Авторские игры</span><h2>Психолого-диагностические <em>игры</em></h2><p>Мои авторские игры показывают, где у человека потенциал, а где травмы, — и сразу дают глубокую проработку.</p></div>
       <div class="board" aria-hidden="true"><svg id="board" viewBox="-110 -110 220 220"></svg></div>
@@ -669,7 +669,7 @@ html .js-rise:not(.in){opacity:0;transform:translateY(22px)}
     </div>
   </section>
 
-  <section class="ch reviews" id="reviews" data-ink="#24170F" data-bg="#F4ECE1">
+  <section class="ch reviews" id="reviews" data-ink="#22170F" data-bg="#F4ECE1">
     <div class="grid">
       <div class="head" data-rise><div><span class="eyebrow">Отзывы</span><h2>Что говорят <em>после работы</em></h2></div><div class="nav"><button type="button" id="rvPrev" aria-label="Предыдущий отзыв"><svg><use href="#arrow"/></svg></button><button type="button" id="rvNext" aria-label="Следующий отзыв"><svg><use href="#arrow"/></svg></button></div></div>
     </div>
@@ -682,7 +682,7 @@ html .js-rise:not(.in){opacity:0;transform:translateY(22px)}
   </section>
 
 
-  <section class="ch book" id="book" data-ink="#F4ECE1" data-bg="#24170F">
+  <section class="ch book" id="book" data-ink="#F4ECE1" data-bg="#22170F">
     <div class="glow glow--a" aria-hidden="true"></div>
     <div class="bk">
       <div class="act" data-rise>
@@ -723,7 +723,7 @@ html .js-rise:not(.in){opacity:0;transform:translateY(22px)}
   <div class="dock"><a class="btn wa-go" id="progGo" href="https://wa.me/77751600636" style="background:var(--em);color:var(--cream)"><svg class="wa" aria-hidden="true" style="width:22px;height:22px"><use href="#wa"/></svg><span>Записаться на курс</span></a></div>
 </dialog>
 
-<footer class="foot" data-ink="#F4ECE1" data-bg="#150E0A">
+<footer class="foot" data-ink="#F4ECE1" data-bg="#0E0A08">
   <div class="word" aria-label="Бахыт Курманова"><span>Бахыт</span><span><em>Курманова</em></span></div>
   <div class="cols">
     <div class="places">
@@ -827,7 +827,7 @@ dlg.addEventListener('close', () => { window.__lenis && window.__lenis.start(); 
 /* game board: wheel of six spheres */
 { const sph = ['Род', 'Семья', 'Личность', 'Финансы', 'Здоровье', 'Предназначение']; let o = '<circle r="100" fill="none" stroke="rgba(247,242,232,.35)" stroke-width="1"/><circle r="64" fill="none" stroke="rgba(247,242,232,.25)" stroke-dasharray="2 5"/>';
   sph.forEach((s, i) => { const a = i / 6 * Math.PI * 2 - Math.PI / 2, x = Math.cos(a) * 100, y = Math.sin(a) * 100; o += `<line x1="0" y1="0" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="rgba(247,242,232,.25)"/><g class="sp" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})"><circle r="9" fill="#C9A35C"/><text y="${y < 0 ? -16 : 26}" text-anchor="middle" fill="#F4ECE1" font-family="Manrope" font-weight="700" font-size="10">${s}</text></g>`; });
-  o += '<g id="chipG"><circle r="20" fill="#150E0A"/><circle r="11" fill="#C9A35C"/></g>';
+  o += '<g id="chipG"><circle r="20" fill="#0E0A08"/><circle r="11" fill="#C9A35C"/></g>';
   $('#board').innerHTML = o; }
 
 
@@ -860,10 +860,10 @@ function ink() {
   cur = cur || ink.last || chapters[0]; ink.last = cur;
   const bg = cur.dataset.bg;
   hdr.style.setProperty('--hdr-ink', cur.dataset.ink); hdr.style.setProperty('--hdr-bg', bg);
-  hdr.style.setProperty('--hdr-mark', ['#F4ECE1', '#F4ECE1'].includes(bg) ? '#7A2232' : (bg === '#7A2232' ? '#F4ECE1' : '#C9A35C'));
+  hdr.style.setProperty('--hdr-mark', ['#F4ECE1', '#F4ECE1'].includes(bg) ? '#6B4A2B' : (bg === '#6B4A2B' ? '#F4ECE1' : '#C9A35C'));
   hdr.classList.toggle('is-solid', !cur.classList.contains('hero') || scrollY > 40);
-  hdr.classList.toggle('on-em', bg === '#7A2232');
-  let topC = '#150E0A'; for (const c of chapters) { const r = c.getBoundingClientRect(); if (r.top <= 1 && r.bottom > 1) topC = c.dataset.bg || topC; }
+  hdr.classList.toggle('on-em', bg === '#6B4A2B');
+  let topC = '#0E0A08'; for (const c of chapters) { const r = c.getBoundingClientRect(); if (r.top <= 1 && r.bottom > 1) topC = c.dataset.bg || topC; }
   tbar.style.backgroundColor = topC;
   /* the page background takes the colour of whatever is just below the screen, so a not-yet-painted area never flashes dark */
   const yb = innerHeight * 1.15; let below = null;
