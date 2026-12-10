@@ -7,7 +7,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#0B1A14">
+<meta name="theme-color" content="#150E0A">
 <meta name="description" content="Бахыт Курманова — дипломированный психолог, 13 лет практики. Системные расстановки, терапия травм детства и рода, обучение психологов. Астана.">
 <meta property="og:title" content="Бахыт Курманова — психолог">
 <meta property="og:description" content="Исцеление травм детства и рода. Консультации, расстановки, обучение и авторские игры. Астана.">
@@ -21,7 +21,7 @@
    COLOUR and TYPE: изумруд на глубоком лесном фоне + крем и тёплое золото, зерно плёнки, свечение; Cormorant Garamond + Manrope.
    LAYOUT: полноэкранные цветные главы на одной 12-колоночной сетке, как у MyTeam. */
 :root{
-  --night:#0B1A14; --forest:#10261D; --deep:#0E3B2A; --em:#028751; --em-l:#3DBE84; --cream:#F7F2E8; --sand:#ECE4D3; --gold:#D4AE6A; --gold-d:#7E5F26; --ink:#13241C; --pain:#C8553D;
+  --night:#150E0A; --forest:#24170F; --deep:#24170F; --em:#7A2232; --em-l:#C9A35C; --cream:#F4ECE1; --sand:#E9DCC9; --gold:#C9A35C; --gold-d:#8A6A2F; --ink:#24170F; --pain:#A8414B;
   --m:clamp(16px,2.2vw,32px); --gap:clamp(12px,1.4vw,20px);
   --f-display:"Cormorant Garamond",Georgia,"Times New Roman",serif; --f-text:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
   --s-xl:clamp(52px,8vw,138px); --s-l:clamp(44px,6.2vw,104px); --s-st:clamp(26px,2.5vw,38px); --s-h:22px; --s-b:18px; --s-t:16px; --s-s:14px;
@@ -30,7 +30,7 @@
   color-scheme:dark;
 }
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px;-webkit-text-size-adjust:100%;overflow-x:hidden;overscroll-behavior:none;background-color:#0B1A14;transition:background-color .2s}
+html{scroll-padding-top:72px;-webkit-text-size-adjust:100%;overflow-x:hidden;overscroll-behavior:none;background-color:#150E0A;transition:background-color .2s}
 html.lenis,html.lenis body{height:auto}
 .lenis.lenis-smooth{scroll-behavior:auto!important}
 .nsaf .tbar{display:none!important}
@@ -92,8 +92,8 @@ strong{font-weight:800}
 .grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap)}
 .glow{position:absolute;border-radius:50%;pointer-events:none;z-index:-1}
 .panel .glow--a{will-change:transform,opacity}
-.glow--a{width:85vmax;height:85vmax;left:66%;top:56%;translate:-50% -50%;background:radial-gradient(closest-side,rgba(61,190,132,.42),rgba(2,135,81,.12) 55%,transparent 72%)}
-.glow--b{width:46vmax;height:46vmax;left:8%;top:6%;translate:-50% -50%;background:radial-gradient(closest-side,rgba(212,174,106,.26),transparent 70%)}
+.glow--a{width:85vmax;height:85vmax;left:66%;top:56%;translate:-50% -50%;background:radial-gradient(closest-side,rgba(201,163,92,.42),rgba(122,34,50,.12) 55%,transparent 72%)}
+.glow--b{width:46vmax;height:46vmax;left:8%;top:6%;translate:-50% -50%;background:radial-gradient(closest-side,rgba(201,163,92,.26),transparent 70%)}
 
 /* HERO */
 .hero{position:relative;height:100svh;min-height:660px;background:var(--night)}
@@ -115,14 +115,9 @@ strong{font-weight:800}
 .hero-act{display:flex;align-items:center;gap:clamp(24px,2.6vw,44px)}
 .promise{display:block;font:600 clamp(22px,1.9vw,30px)/1.1 var(--f-display);font-style:italic;color:var(--cream)}
 .promise b{font-style:normal;color:var(--gold);font-weight:700}
-.me{position:absolute;right:clamp(0px,4vw,80px);bottom:0;height:min(92%,900px);aspect-ratio:848/1149;z-index:1;will-change:transform}
-.me img{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;-webkit-mask-image:linear-gradient(#000 80%,transparent 100%),linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(#000 80%,transparent 100%),linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-composite:intersect}
-.halo{position:absolute;left:50%;top:21%;width:118%;aspect-ratio:1;translate:-50% -50%;pointer-events:none}
-.halo svg{width:100%;height:100%;overflow:visible;animation:spin 60s linear infinite;will-change:transform}
-@keyframes spin{to{rotate:360deg}}
-.halo circle{fill:none;stroke:var(--gold);stroke-width:1.2;opacity:.55}
-.halo .sat{fill:var(--gold);stroke:none;opacity:1}
-.tag{position:absolute;z-index:3;display:flex;flex-direction:column;gap:2px;padding:14px 18px;border-radius:18px;background:rgba(11,26,20,.86);box-shadow:inset 0 0 0 1px rgba(247,242,232,.16);will-change:transform}
+.me{position:absolute;right:0;bottom:0;height:100%;aspect-ratio:1000/1499;z-index:1;will-change:transform}
+.me img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%),linear-gradient(#000 70%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 30%),linear-gradient(#000 70%,transparent);mask-composite:intersect}
+.tag{position:absolute;z-index:3;display:flex;flex-direction:column;gap:2px;padding:14px 18px;border-radius:18px;background:rgba(21,14,10,.86);box-shadow:inset 0 0 0 1px rgba(247,242,232,.16);will-change:transform}
 .tag b{font:700 34px/1 var(--f-display);color:var(--gold)}
 .tag span{font:600 13px/1.3 var(--f-text);opacity:.9}
 .tag--a{left:-4%;top:52%;animation:float 6s ease-in-out infinite}
@@ -142,7 +137,7 @@ strong{font-weight:800}
 .statement .a{font-style:italic;color:var(--em)}
 .about .after{margin-top:28px;max-width:52ch}
 .about .after em{font-style:italic}
-.facts{grid-column:1/8;margin-top:clamp(40px,5vw,72px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
+.facts{grid-column:1/8;margin-top:clamp(40px,5vw,72px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
 .fact{padding-top:18px;border-top:2px solid var(--ink)}
 .fact b{display:block;font:700 clamp(48px,5.4vw,88px)/.9 var(--f-display);color:var(--em)}
 .fact b small{font-size:.5em}
@@ -150,7 +145,7 @@ strong{font-weight:800}
 .arch{grid-column:9/13;grid-row:1/3;align-self:center;position:relative;border-radius:999px 999px 28px 28px;overflow:hidden;aspect-ratio:3/4.3;background:var(--sand)}
 .arch img{width:100%;height:118%;object-fit:cover;object-position:50% 20%;will-change:transform}
 .arch::after{content:"";position:absolute;inset:12px;border-radius:999px 999px 18px 18px;box-shadow:inset 0 0 0 1px rgba(247,242,232,.7);pointer-events:none}
-.sign{position:absolute;left:7%;bottom:8%;z-index:2;padding:14px 22px;border-radius:999px;background:var(--em);color:var(--cream);font:600 20px/1.1 var(--f-display);font-style:italic;rotate:-4deg;box-shadow:0 18px 30px rgba(14,59,42,.25)}
+.sign{position:absolute;left:7%;bottom:8%;z-index:2;padding:14px 22px;border-radius:999px;background:var(--em);color:var(--cream);font:600 20px/1.1 var(--f-display);font-style:italic;rotate:-4deg;box-shadow:0 18px 30px rgba(36,23,15,.25)}
 
 /* ROD — constellation, pinned */
 .rod{position:relative;height:100svh;min-height:640px;overflow:hidden;isolation:isolate;background-color:var(--night);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);padding:0 var(--m);align-items:center}
@@ -204,15 +199,15 @@ strong{font-weight:800}
 .therapy .lead,.learn .lead{grid-column:1/7}
 .cards{grid-column:1/13;margin-top:clamp(40px,5vw,72px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
 .card{position:relative;display:flex;flex-direction:column;gap:18px;padding:clamp(26px,2.8vw,44px);border-radius:28px;background:var(--sand);overflow:hidden;isolation:isolate;transition:transform .45s var(--ease),box-shadow .45s}
-.card:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(14,59,42,.45)}
+.card:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(36,23,15,.45)}
 .card .top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
-.card .kind{font:800 12px/1 var(--f-text);letter-spacing:.14em;text-transform:uppercase;padding:9px 14px;border-radius:999px;background:rgba(19,36,28,.08)}
+.card .kind{font:800 12px/1 var(--f-text);letter-spacing:.14em;text-transform:uppercase;padding:9px 14px;border-radius:999px;background:rgba(36,23,15,.08)}
 .card .num{font:600 64px/.8 var(--f-display);font-style:italic;opacity:.16}
 .card h3{font-size:clamp(34px,3vw,50px)}
 .card p{font-size:var(--s-t)}
 .card .meta{display:flex;flex-wrap:wrap;gap:8px}
-.card .meta span{font:600 14px/1.2 var(--f-text);padding:9px 14px;border-radius:999px;box-shadow:inset 0 0 0 1.5px rgba(19,36,28,.25)}
-.card .cf{margin-top:auto;padding-top:22px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;border-top:1px solid rgba(19,36,28,.15)}
+.card .meta span{font:600 14px/1.2 var(--f-text);padding:9px 14px;border-radius:999px;box-shadow:inset 0 0 0 1.5px rgba(36,23,15,.25)}
+.card .cf{margin-top:auto;padding-top:22px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;border-top:1px solid rgba(36,23,15,.15)}
 .card .price,.game .price{font:700 clamp(36px,3vw,50px)/1 var(--f-display);max-width:none}
 .price small{display:block;font:600 13px/1.4 var(--f-text);opacity:.7;margin-bottom:6px}
 .card--dark{background:var(--night);color:var(--cream)}
@@ -239,7 +234,7 @@ strong{font-weight:800}
 .learn{background-color:var(--forest);color:var(--cream);overflow:hidden;isolation:isolate}
 .learn .eyebrow{color:var(--gold)}
 .learn .intro{grid-column:7/13;align-self:end;max-width:46ch;opacity:.9}
-.courses{grid-column:1/13;margin-top:clamp(40px,5vw,72px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
+.courses{grid-column:1/13;margin-top:clamp(40px,5vw,72px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
 .course{position:relative;display:flex;flex-direction:column;gap:18px;padding:clamp(24px,2.4vw,36px);border-radius:28px;background:rgba(247,242,232,.05);box-shadow:inset 0 0 0 1px rgba(247,242,232,.14);min-height:560px;transition:background .4s,transform .45s var(--ease)}
 .course:hover{background:rgba(247,242,232,.09);transform:translateY(-6px)}
 .course .no{font:600 90px/.8 var(--f-display);font-style:italic;color:var(--gold);opacity:.9}
@@ -254,14 +249,14 @@ strong{font-weight:800}
 .course .btn--line{color:var(--cream)}
 .course .btn--line:hover{background:var(--cream)}.course .btn--line:hover span{color:var(--night)}
 .course--hl{background:var(--em);box-shadow:none}
-.course--hl:hover{background:#04945A}
+.course--hl:hover{background:#8C2A3B}
 .course--hl .meta span::before{background:var(--gold)}
 .badges{grid-column:1/13;margin-top:40px;display:flex;flex-wrap:wrap;gap:10px}
 .badges span{font:600 15px/1 var(--f-text);padding:13px 18px;border-radius:999px;background:rgba(247,242,232,.08)}
 
 /* program dialog */
 dialog.prog{width:min(860px,100vw);max-width:100vw;max-height:100dvh;height:100dvh;margin:0 0 0 auto;padding:0;border:0;background:var(--cream);color:var(--ink);overflow:hidden}
-dialog.prog::backdrop{background:rgba(11,26,20,.6);backdrop-filter:blur(4px)}
+dialog.prog::backdrop{background:rgba(21,14,10,.6);backdrop-filter:blur(4px)}
 dialog.prog[open]{animation:slidein .55s var(--ease)}
 @keyframes slidein{from{transform:translateX(100%)}to{transform:none}}
 .prog .sc{height:100%;overflow-y:auto;overscroll-behavior:contain;padding:clamp(28px,4vw,56px) clamp(20px,4vw,56px) 120px}
@@ -272,7 +267,7 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
 .prog .blk{margin-top:34px}
 .prog .blk h4{margin:0 0 12px;font:800 13px/1.3 var(--f-text);letter-spacing:.14em;text-transform:uppercase;color:var(--em)}
 .prog ol{margin:0;padding:0;list-style:none;counter-reset:l var(--start,0)}
-.prog ol li{counter-increment:l;display:grid;grid-template-columns:44px 1fr;gap:10px;padding:14px 0;border-top:1px solid rgba(19,36,28,.12);font-size:var(--s-t);line-height:1.5}
+.prog ol li{counter-increment:l;display:grid;grid-template-columns:44px 1fr;gap:10px;padding:14px 0;border-top:1px solid rgba(36,23,15,.12);font-size:var(--s-t);line-height:1.5}
 .prog ol li::before{content:counter(l);font:600 24px/1 var(--f-display);font-style:italic;color:var(--gold-d)}
 .prog ol li b{display:block;font-weight:800}
 .prog ol li span{opacity:.8}
@@ -299,7 +294,7 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
 .game p{font-size:var(--s-t);opacity:.92}
 .game .who{display:inline-flex;width:fit-content;font:800 13px/1 var(--f-text);padding:10px 14px;border-radius:999px;background:var(--gold);color:var(--night)}
 .game .cf{margin-top:auto;padding-top:22px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid rgba(247,242,232,.2)}
-.game:nth-child(2) .cf{border-color:rgba(19,36,28,.15)}
+.game:nth-child(2) .cf{border-color:rgba(36,23,15,.15)}
 .game .price{color:var(--gold)}
 .game:nth-child(2) .price{color:var(--em)}
 .game .price span{display:block;margin-top:8px;font:600 14px/1.3 var(--f-text);color:inherit;opacity:.8}
@@ -307,7 +302,7 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
 .game:nth-child(2) .btn:hover{background:var(--night)}
 
 /* REVIEWS — sand */
-.reviews{background-color:var(--sand);color:var(--ink);overflow:hidden}
+.reviews{background-color:var(--cream);color:var(--ink);overflow:hidden}
 .reviews .eyebrow{color:var(--em)}
 .reviews .head{grid-column:1/13;display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
 .reviews .nav{display:flex;gap:10px}
@@ -321,13 +316,13 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
 .rail.js-rail{transition:transform .9s cubic-bezier(.2,.7,.1,1),opacity .6s ease}
 .rail.js-rail:not(.in){transform:translateX(120px);opacity:0}
 .rail.drag{cursor:grabbing;scroll-snap-type:none}
-.rv{margin:0;flex:0 0 min(440px,82vw);scroll-snap-align:start;display:flex;flex-direction:column;gap:18px;padding:clamp(26px,2.6vw,38px);border-radius:28px;background:var(--cream);box-shadow:0 24px 40px -32px rgba(14,59,42,.5);user-select:none}
-.rv:nth-child(2n){background:var(--night);color:var(--cream)}
+.rv{margin:0;background:var(--sand)!important;flex:0 0 min(440px,82vw);scroll-snap-align:start;display:flex;flex-direction:column;gap:18px;padding:clamp(26px,2.6vw,38px);border-radius:28px;background:var(--cream);box-shadow:0 24px 40px -32px rgba(36,23,15,.5);user-select:none}
+.rv:nth-child(2n){background:var(--night)!important;color:var(--cream)}
 .rv .q{font:700 90px/.5 var(--f-display);color:var(--em);height:36px}
 .rv:nth-child(2n) .q{color:var(--gold)}
 .rv blockquote{margin:0;font:500 clamp(21px,1.6vw,25px)/1.35 var(--f-display);font-style:italic}
 .rv blockquote p+p{margin-top:.6em}
-.rv .by{margin-top:auto;padding-top:18px;display:flex;align-items:center;gap:12px;font:600 14px/1.3 var(--f-text);border-top:1px solid rgba(19,36,28,.14)}
+.rv .by{margin-top:auto;padding-top:18px;display:flex;align-items:center;gap:12px;font:600 14px/1.3 var(--f-text);border-top:1px solid rgba(36,23,15,.14)}
 .rv:nth-child(2n) .by{border-color:rgba(247,242,232,.2)}
 .rv .by i{width:36px;height:36px;border-radius:50%;background:var(--em);flex:none;display:grid;place-items:center;color:var(--cream);font:700 16px/1 var(--f-display);font-style:normal}
 
@@ -349,7 +344,7 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
 .btn--wa .wa{width:24px;height:24px}
 .note{margin-top:14px;font-size:var(--s-t);opacity:.8}
 .alt{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
-.alt a{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px 0 14px;border-radius:999px;box-shadow:inset 0 0 0 1.5px rgba(19,36,28,.28);font:700 15px/1 var(--f-text);text-decoration:none;color:var(--ink);transition:background .25s,color .25s,box-shadow .25s}
+.alt a{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px 0 14px;border-radius:999px;box-shadow:inset 0 0 0 1.5px rgba(36,23,15,.28);font:700 15px/1 var(--f-text);text-decoration:none;color:var(--ink);transition:background .25s,color .25s,box-shadow .25s}
 .alt a svg{width:18px;height:18px;color:var(--em)}
 .alt a:hover,.alt a:active{background:var(--ink);color:var(--cream);box-shadow:none}
 .alt a:hover svg,.alt a:active svg{color:var(--em-l)}
@@ -364,7 +359,7 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
 
 /* FOOTER */
 .foot{position:relative;isolation:isolate;background-color:var(--night);color:var(--cream);padding:clamp(56px,6vw,96px) var(--m) 32px;min-height:80svh;display:flex;flex-direction:column}
-.foot::after{content:"";position:absolute;left:0;right:0;bottom:0;height:140px;z-index:-1;pointer-events:none;background:linear-gradient(rgba(28,42,35,0),#1C2A23 85%)}
+.foot::after{content:"";position:absolute;left:0;right:0;bottom:0;height:140px;z-index:-1;pointer-events:none;background:linear-gradient(rgba(28,42,35,0),#24170F 85%)}
 .word{font:600 clamp(72px,13.5vw,260px)/.86 var(--f-display);letter-spacing:-.02em;white-space:nowrap;display:flex;flex-direction:column}
 .word span:last-child{padding-left:.5em}
 .word svg{width:.82em;height:.7em;flex:none;color:var(--em-l);margin-bottom:.06em}
@@ -415,8 +410,8 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
   .hero .eyebrow{order:1}.hero h1{order:2}.me{order:3}.hero-sub{order:4}.hero-act{order:5}
   .hero h1{font-size:min(13vw,76px);margin-top:14px}
   .hero h1 .ln:nth-child(2){padding-left:.4em}
-  .me{position:relative;right:auto;bottom:auto;height:auto;width:min(74vw,360px,calc(var(--svh,100svh)*.31));align-self:center;margin:auto 0 0;aspect-ratio:848/1149}
-  .me img{position:relative}
+  .me{position:relative;right:auto;bottom:auto;height:auto;width:min(86vw,420px,calc(var(--svh,100svh)*.37));align-self:center;margin:auto 0 0;aspect-ratio:1000/1180}
+  .me img{-webkit-mask-image:radial-gradient(ellipse 52% 60% at 50% 40%,#000 55%,transparent 100%),linear-gradient(transparent,#000 18%);-webkit-mask-composite:source-in;mask-image:radial-gradient(ellipse 52% 60% at 50% 40%,#000 55%,transparent 100%),linear-gradient(transparent,#000 18%);mask-composite:intersect}
   .nsaf .panel{padding-bottom:calc(96px + var(--sab,env(safe-area-inset-bottom)))}
   .tag{display:none}
   .hero-sub{margin:0;margin-top:-6px;font-size:var(--s-t)}
@@ -466,7 +461,7 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
   .game .cf{flex-direction:column;align-items:stretch}
   .reviews .head{flex-direction:column;align-items:flex-start}
   .reviews .nav{display:none}
-  .rv{box-shadow:inset 0 0 0 1px rgba(19,36,28,.1)}
+  .rv{box-shadow:inset 0 0 0 1px rgba(36,23,15,.1)}
   .book{min-height:0;padding:0}
   .bk{display:block}
   .act{grid-template-columns:1fr;border-radius:0;padding:64px 20px 56px}
@@ -485,7 +480,7 @@ dialog.prog[open]{animation:slidein .55s var(--ease)}
 html .js-rise{transition:opacity .5s ease,transform .6s cubic-bezier(.2,.7,.1,1),background .4s,box-shadow .45s}
 html .js-rise:not(.in){opacity:0;transform:translateY(22px)}
 @media (prefers-reduced-motion:reduce){
-  .btn--xl::before,.btn--xl::after,.btn--xl svg,.halo svg,.tag,.free::before,.scrollcue::after{animation:none!important}
+  .btn--xl::before,.btn--xl::after,.btn--xl svg,.tag,.free::before,.scrollcue::after{animation:none!important}
 }
 </style>
 </head>
@@ -513,20 +508,19 @@ html .js-rise:not(.in){opacity:0;transform:translateY(22px)}
 </header>
 
 <main id="top">
-  <section class="hero" data-ink="#F7F2E8" data-bg="#0B1A14" aria-label="Бахыт Курманова">
+  <section class="hero" data-ink="#F4ECE1" data-bg="#150E0A" aria-label="Бахыт Курманова">
     <div class="panel" id="panel">
       <div class="glow glow--a" aria-hidden="true"></div>
       <div class="glow glow--b" aria-hidden="true"></div>
       <div class="stars" id="stars" aria-hidden="true"><i></i><i></i><i></i></div>
       <div class="me" id="me">
-        <div class="halo" aria-hidden="true"><svg viewBox="-100 -100 200 200"><circle r="92"/><circle r="74" style="stroke-dasharray:2 6"/><circle class="sat" cx="0" cy="-92" r="3.2"/><circle class="sat" cx="65" cy="65" r="2.2"/></svg></div>
-        <img src="assets/portrait.webp" srcset="assets/portrait-520.webp 520w, assets/portrait.webp 848w" sizes="(max-width:900px) 78vw, 40vw" width="848" height="1280" alt="Бахыт Курманова, психолог, в белой рубашке">
+        <img src="assets/hero.webp" srcset="assets/hero-600.webp 600w, assets/hero.webp 1000w" sizes="(max-width:900px) 80vw, 42vw" width="1000" height="1499" alt="Бахыт Курманова, психолог" fetchpriority="high">
         <div class="tag tag--a"><b>13 лет</b><span>в психологии</span></div>
         <div class="tag tag--b"><b>18 лет</b><span>в системе МВД</span></div>
       </div>
       <div class="hero-col">
-        <span class="eyebrow">Бахыт Курманова · психолог</span>
-        <h1><span class="ln"><span>Ради себя</span></span><span class="ln"><span>и будущих поколений</span></span></h1>
+        <span class="eyebrow">Психолог · 13 лет практики</span>
+        <h1><span class="ln"><span>Бахыт</span></span><span class="ln"><span>Курманова</span></span></h1>
         <p class="hero-sub">13 лет помогаю тем, кто застрял <em>в боли, долге <br class="dx">и выживании</em>, прийти <strong>к осознанности и мудрости</strong>.</p>
         <div class="hero-act"><a class="btn btn--xl mag" href="#book"><span>Записаться</span> <svg aria-hidden="true"><use href="#arrow"/></svg></a><span class="promise">Первые <b>15 минут</b><br class="dx"> консультации — бесплатно</span></div>
       </div>
@@ -534,7 +528,7 @@ html .js-rise:not(.in){opacity:0;transform:translateY(22px)}
     </div>
   </section>
 
-  <section class="ch about" id="me" data-ink="#13241C" data-bg="#F7F2E8">
+  <section class="ch about" id="me" data-ink="#24170F" data-bg="#F4ECE1">
     <div class="grid">
       <div class="txt">
         <span class="eyebrow" data-rise>Обо мне</span>
@@ -546,12 +540,11 @@ html .js-rise:not(.in){opacity:0;transform:translateY(22px)}
       <div class="facts" data-stagger>
         <div class="fact"><b data-count="13">13</b><span>лет в психологии</span></div>
         <div class="fact"><b data-count="18">18</b><span>лет в системе МВД</span></div>
-        <div class="fact"><b data-count="60">60</b><span>часов классической терапии заменяет 1 расстановка</span></div>
       </div>
     </div>
   </section>
 
-  <section class="rod" id="rod" data-ink="#F7F2E8" data-bg="#0B1A14" aria-label="Травмы рода">
+  <section class="rod" id="rod" data-ink="#F4ECE1" data-bg="#150E0A" aria-label="Травмы рода">
     <div class="glow glow--a" aria-hidden="true"></div>
     <div class="words">
       <p class="ph p1">Травмы рода<br>передаются <em>из поколения<br>в поколение</em></p>
@@ -559,7 +552,7 @@ html .js-rise:not(.in){opacity:0;transform:translateY(22px)}
       <p class="ph p3">И тогда свет идёт<br><em>дальше по роду</em><small>Расстановка возвращает силу рода вам, вашим детям и внукам.</small></p>
     </div>
     <svg class="tree" id="tree" viewBox="0 0 1420 760" role="img" aria-label="Созвездие рода: прабабушки и прадедушки, бабушки и дедушки, родители и вы">
-      <defs><radialGradient id="rad"><stop offset="0" stop-color="#D4AE6A" stop-opacity=".9"/><stop offset=".4" stop-color="#3DBE84" stop-opacity=".35"/><stop offset="1" stop-color="#3DBE84" stop-opacity="0"/></radialGradient></defs>
+      <defs><radialGradient id="rad"><stop offset="0" stop-color="#C9A35C" stop-opacity=".9"/><stop offset=".4" stop-color="#C9A35C" stop-opacity=".35"/><stop offset="1" stop-color="#C9A35C" stop-opacity="0"/></radialGradient></defs>
       <circle class="burst" id="burst" cx="600" cy="640" r="520"/>
       <g id="lines"></g>
       <path class="pain" id="pain" d="M407 100 L471 280 L343 460 L600 640"/>
@@ -574,7 +567,7 @@ html .js-rise:not(.in){opacity:0;transform:translateY(22px)}
 
   <div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
 
-  <section class="ch help" id="help" data-ink="#F7F2E8" data-bg="#0E3B2A">
+  <section class="ch help" id="help" data-ink="#F4ECE1" data-bg="#24170F">
     <div class="glow glow--b" aria-hidden="true"></div>
     <div class="grid">
       <div class="head" data-rise><h2>С чем можно <em>обратиться</em></h2><p>Семь направлений, с которыми ко мне приходят чаще всего. Нажмите на своё — откроется WhatsApp с готовым сообщением.</p></div>
@@ -591,7 +584,7 @@ html .js-rise:not(.in){opacity:0;transform:translateY(22px)}
     </div>
   </section>
 
-  <section class="ch therapy" id="therapy" data-ink="#13241C" data-bg="#F7F2E8">
+  <section class="ch therapy" id="therapy" data-ink="#24170F" data-bg="#F4ECE1">
     <div class="grid">
       <div class="lead" data-rise><span class="eyebrow">Терапия</span><h2>Форматы <em>работы</em></h2></div>
       <p class="intro" data-rise>Индивидуально, в группе, вдвоём с партнёром или длительным пакетом. Запись — в WhatsApp, кнопка под каждым форматом.</p>
@@ -607,49 +600,42 @@ html .js-rise:not(.in){opacity:0;transform:translateY(22px)}
           <div class="top"><span class="kind">В группе</span><span class="num" aria-hidden="true">02</span></div>
           <h3>Групповая расстановка</h3>
           <p>Исцеление глубоких бессознательных травм детства и рода.</p>
-          <div class="meta"><span>1 расстановка = 60 часов классической терапии</span></div>
-          <div class="cf"><p class="price"><small>Стоимость</small>100 000 ₸</p><a class="btn wa-go" data-msg="групповую расстановку" href="https://wa.me/77751600636"><span>Записаться</span> <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+          <div class="meta"><span>Групповая работа</span></div>
+          <div class="cf"><p class="price"><small>Стоимость</small>120 000 ₸</p><a class="btn wa-go" data-msg="групповую расстановку" href="https://wa.me/77751600636"><span>Записаться</span> <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
         </article>
         <article class="card">
           <div class="top"><span class="kind">Вдвоём</span><span class="num" aria-hidden="true">03</span></div>
           <h3>Семейная консультация для пары</h3>
           <p>Диагностика подсознания и передача информации с энергетического поля — для вас и вашего партнёра.</p>
           <div class="meta"><span>1,5 часа</span><span class="free">Первые 15 минут бесплатно</span></div>
-          <div class="cf"><p class="price"><small>Стоимость</small>120 000 ₸</p><a class="btn btn--dark wa-go" data-msg="семейную консультацию для пары" href="https://wa.me/77751600636"><span>Записаться</span> <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+          <div class="cf"><p class="price"><small>Стоимость</small>150 000 ₸</p><a class="btn btn--dark wa-go" data-msg="семейную консультацию для пары" href="https://wa.me/77751600636"><span>Записаться</span> <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
         </article>
         <article class="card card--dark">
           <div class="top"><span class="kind">Глубокая работа</span><span class="num" aria-hidden="true">04</span></div>
           <h3>Пакет терапии</h3>
           <p>7 приёмов: микс индивидуальных и групповых работ. Год личного сопровождения психолога.</p>
           <div class="meta"><span>12 месяцев</span><span>Сопровождение 24/7</span></div>
-          <div class="cf"><p class="price"><small>Стоимость</small>630 000 ₸</p><a class="btn wa-go" data-msg="пакет терапии" href="https://wa.me/77751600636"><span>Записаться</span> <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+          <div class="cf"><p class="price"><small>Стоимость</small>730 000 ₸</p><a class="btn wa-go" data-msg="пакет терапии" href="https://wa.me/77751600636"><span>Записаться</span> <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="ch learn" id="learn" data-ink="#F7F2E8" data-bg="#10261D">
+  <section class="ch learn" id="learn" data-ink="#F4ECE1" data-bg="#24170F">
     <div class="glow glow--a" aria-hidden="true"></div>
     <div class="grid">
-      <div class="lead" data-rise><span class="eyebrow">Обучение</span><h2>Курсы <em>для психологов</em> и для себя</h2></div>
-      <p class="intro" data-rise>Три программы: от исцеления себя до профессии психолога и расстановщика. Гибридный формат, Астана, сертификат по окончании.</p>
+      <div class="lead" data-rise><span class="eyebrow">Обучение</span><h2>Курсы <em>для психологов</em></h2></div>
+      <p class="intro" data-rise>Две профессиональные программы: психолог-практик и расстановщик. Гибридный формат, Астана, сертификат по окончании.</p>
       <div class="courses" data-stagger>
-        <article class="course">
-          <span class="no">I</span><span class="kind">Для себя</span>
-          <h3>Терапевтическая трансформация личности</h3>
-          <p>Для тех, кто хочет исцелиться от и до и освоить азы психологии во всех сферах жизни.</p>
-          <div class="meta"><span>8 месяцев, 30 занятий</span><span>1 раз в неделю по 4 часа</span></div>
-          <div class="acts"><button class="btn btn--line open-prog" data-c="ttl" type="button"><span>Программа</span></button><a class="btn wa-go" data-msg="курс «Терапевтическая трансформация личности»" href="https://wa.me/77751600636"><span>Записаться</span></a></div>
-        </article>
         <article class="course course--hl">
-          <span class="no">II</span><span class="kind">Профессия</span>
+          <span class="no">I</span><span class="kind">Профессия</span>
           <h3>Психолог-практик</h3>
           <p>Самые эффективные методы психологии в 12 направлениях и авторский метод диагностики подсознания Бахыт Курмановой.</p>
           <div class="meta"><span>6 месяцев, 24 занятия</span><span>1 раз в неделю по 4 часа</span><span>3 супервизии</span></div>
           <div class="acts"><button class="btn btn--line open-prog" data-c="pp" type="button"><span>Программа</span></button><a class="btn btn--gold wa-go" data-msg="курс «Психолог-практик»" href="https://wa.me/77751600636"><span>Записаться</span></a></div>
         </article>
         <article class="course">
-          <span class="no">III</span><span class="kind">Профессия</span>
+          <span class="no">II</span><span class="kind">Профессия</span>
           <h3>Индивидуальный и групповой расстановщик</h3>
           <p>Самый глубокий метод в психологии — системные расстановки по Б. Хеллингеру и Ф. Рупперту для индивидуальной и групповой терапии.</p>
           <div class="meta"><span>6 месяцев, 24 занятия</span><span>1 раз в неделю по 4 часа</span><span>3 супервизии</span></div>
@@ -660,7 +646,7 @@ html .js-rise:not(.in){opacity:0;transform:translateY(22px)}
     </div>
   </section>
 
-  <section class="ch games" id="games" data-ink="#F7F2E8" data-bg="#028751">
+  <section class="ch games" id="games" data-ink="#F4ECE1" data-bg="#7A2232">
     <div class="grid">
       <div class="lead" data-rise><span class="eyebrow">Авторские игры</span><h2>Психолого-диагностические <em>игры</em></h2><p>Мои авторские игры показывают, где у человека потенциал, а где травмы, — и сразу дают глубокую проработку.</p></div>
       <div class="board" aria-hidden="true"><svg id="board" viewBox="-110 -110 220 220"></svg></div>
@@ -683,7 +669,7 @@ html .js-rise:not(.in){opacity:0;transform:translateY(22px)}
     </div>
   </section>
 
-  <section class="ch reviews" id="reviews" data-ink="#13241C" data-bg="#ECE4D3">
+  <section class="ch reviews" id="reviews" data-ink="#24170F" data-bg="#F4ECE1">
     <div class="grid">
       <div class="head" data-rise><div><span class="eyebrow">Отзывы</span><h2>Что говорят <em>после работы</em></h2></div><div class="nav"><button type="button" id="rvPrev" aria-label="Предыдущий отзыв"><svg><use href="#arrow"/></svg></button><button type="button" id="rvNext" aria-label="Следующий отзыв"><svg><use href="#arrow"/></svg></button></div></div>
     </div>
@@ -696,7 +682,7 @@ html .js-rise:not(.in){opacity:0;transform:translateY(22px)}
   </section>
 
 
-  <section class="ch book" id="book" data-ink="#F7F2E8" data-bg="#10261D">
+  <section class="ch book" id="book" data-ink="#F4ECE1" data-bg="#24170F">
     <div class="glow glow--a" aria-hidden="true"></div>
     <div class="bk">
       <div class="act" data-rise>
@@ -737,7 +723,7 @@ html .js-rise:not(.in){opacity:0;transform:translateY(22px)}
   <div class="dock"><a class="btn wa-go" id="progGo" href="https://wa.me/77751600636" style="background:var(--em);color:var(--cream)"><svg class="wa" aria-hidden="true" style="width:22px;height:22px"><use href="#wa"/></svg><span>Записаться на курс</span></a></div>
 </dialog>
 
-<footer class="foot" data-ink="#F7F2E8" data-bg="#0B1A14">
+<footer class="foot" data-ink="#F4ECE1" data-bg="#150E0A">
   <div class="word" aria-label="Бахыт Курманова"><span>Бахыт</span><span><em>Курманова</em></span></div>
   <div class="cols">
     <div class="places">
@@ -801,15 +787,6 @@ $$('#lines path').forEach(prep); prep($('#pain'));
 
 /* course programs */
 const P = {
-  ttl: { t: 'Терапевтическая трансформация личности', info: ['30 занятий × 4 часа', '1 раз в неделю', 'Офлайн + онлайн сопровождение', 'Ведущая: Бахыт Курманова', 'Астана', 'Сертификат'], msg: 'курс «Терапевтическая трансформация личности»',
-    blocks: [
-      ['Блок I. Пробуждение', [['Путь души. Путь героя', 'Метафора пути, стадии трансформации, мифологическая структура'], ['Основы системных порядков по Б. Хеллингеру', 'Вводная групповая расстановка'], ['Треугольник Карпмана', 'Созависимость, нарциссизм. Выход из роли'], ['Совесть, вина и лояльность', 'Противоречие между индивидуальностью и принадлежностью'], ['Я и мои предки. Родовые тени', 'Цинизм, скептицизм, осуждение как маркеры разрыва с родом'], ['Сиблинги, мёртвые, аборты', 'Место мёртвых в поле. Влияние нерождённых на судьбу']]],
-      ['Блок II. Выход из матрицы', [['Системные паттерны и лояльности', 'Чему пора сказать «нет». Работа с бессознательными договорами'], ['Выбор жизни', 'Прошлое или будущее. Жизнь или смерть. Идентификация с ушедшими'], ['Связь души, ума и тела', 'Расстановочные работы с частями Я'], ['Мама и папа', 'Глубинная диагностика и восстановление связи'], ['Сепарация', 'Свобода от родительских сценариев. Индивидуализация без отвержения'], ['Трансформация детско-родительской связи', 'Восстановление «потока» любви. От детского восприятия к взрослому']]],
-      ['Блок III. Исцеление травм', [['Этапы развития личности', 'Психосексуальные и эго-фазы. Основы формирования характера'], ['Травмы и расщепления', 'Как формируются части. Механизмы защиты'], ['Исцеление внутреннего ребёнка. Установление границ', 'Работа с уязвимостью и нарушением границ'], ['РВР (Родитель — Взрослый — Ребёнок) по Э. Берну', 'Психологическое взросление'], ['Психологические игры и субличности', 'Распознавание стратегий выживания. Диалог с теневыми частями']]],
-      ['Блок IV. Обретение новых образов', [['Ядро души: внутренний мужчина, женщина и ребёнок', 'Восстановление внутреннего ядра'], ['Женская инициация и предназначение', 'Образ Матери, Жрицы, Девы, Творящей. Работа по женскому роду'], ['Мужское предназначение и путь силы', 'Образ Отца, Героя, Мудреца. Работа по мужскому роду'], ['Архетипы отношений по Юнгу', 'Анима, Анимус, Персона, Тень. Влияние внутренних образов на реальные связи'], ['Реальный и идеальный партнёр', 'Снятие проекций. Реконструкция образа любви']]],
-      ['Блок V. Раскрытие потенциала', [['Интересы, таланты, потенциал', 'Расстановка жизненных ресурсов и линий развития'], ['Предназначение и реализация', 'Работа с внутренними разрешениями и внешними ограничениями'], ['Место в мире и профессии', 'Групповая работа на признание ценности своего пути'], ['Законы денег. Денежные сценарии', 'Убеждения, страхи, ограничители. Практика с денежным полем'], ['Деньги рода. Энергия изобилия', 'Как род влияет на материальную реализацию'], ['Выход из долгов, зависимости и дефицита', 'Проработка денежной воронки'], ['Работа с запросами через метафорические карты', ''], ['Выход в трансформацию', '']]]],
-    extra: ['Лекции и записи занятий', 'Поддерживающий чат', 'Сертификация'],
-    res: ['Обретает самоценность и здоровую самооценку', 'Выстраивает здоровые отношения с близкими', 'Раскрывает свой потенциал и понимает своё предназначение', 'Монетизирует свои интересы и хобби'] },
   pp: { t: 'Психолог-практик', info: ['24 занятия × 4 часа', '1 раз в неделю', 'Офлайн + онлайн сопровождение', 'Ведущая: Бахыт Курманова', 'Астана', 'Сертификат'], msg: 'курс «Психолог-практик»',
     blocks: [
       ['Блок I. Истоки, понятия, ключевые школы и модели личности', [['История и философия психологии', 'Отличие научной и житейской психологии. Философские корни: Платон, Аристотель, стоики. Фрейд, Юнг, Адлер. 20 ключевых фигур в истории психологии'], ['Что такое личность', 'Личность, характер, темперамент. Психические функции и их расстройства. Неврозы, психозы, расстройства адаптации. Структура и динамика психики'], ['Развитие психики и формирование личности', 'Психосексуальное развитие (Фрейд), психосоциальные стадии (Эриксон), объектные отношения (Малер, Кляйн, Салливан), типы привязанности (Боулби, Эйнсворт), виды травм по Рупперту, уровни организации психики']]],
@@ -849,8 +826,8 @@ dlg.addEventListener('close', () => { window.__lenis && window.__lenis.start(); 
 
 /* game board: wheel of six spheres */
 { const sph = ['Род', 'Семья', 'Личность', 'Финансы', 'Здоровье', 'Предназначение']; let o = '<circle r="100" fill="none" stroke="rgba(247,242,232,.35)" stroke-width="1"/><circle r="64" fill="none" stroke="rgba(247,242,232,.25)" stroke-dasharray="2 5"/>';
-  sph.forEach((s, i) => { const a = i / 6 * Math.PI * 2 - Math.PI / 2, x = Math.cos(a) * 100, y = Math.sin(a) * 100; o += `<line x1="0" y1="0" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="rgba(247,242,232,.25)"/><g class="sp" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})"><circle r="9" fill="#D4AE6A"/><text y="${y < 0 ? -16 : 26}" text-anchor="middle" fill="#F7F2E8" font-family="Manrope" font-weight="700" font-size="10">${s}</text></g>`; });
-  o += '<g id="chipG"><circle r="20" fill="#0B1A14"/><circle r="11" fill="#3DBE84"/></g>';
+  sph.forEach((s, i) => { const a = i / 6 * Math.PI * 2 - Math.PI / 2, x = Math.cos(a) * 100, y = Math.sin(a) * 100; o += `<line x1="0" y1="0" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="rgba(247,242,232,.25)"/><g class="sp" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})"><circle r="9" fill="#C9A35C"/><text y="${y < 0 ? -16 : 26}" text-anchor="middle" fill="#F4ECE1" font-family="Manrope" font-weight="700" font-size="10">${s}</text></g>`; });
+  o += '<g id="chipG"><circle r="20" fill="#150E0A"/><circle r="11" fill="#C9A35C"/></g>';
   $('#board').innerHTML = o; }
 
 
@@ -883,10 +860,10 @@ function ink() {
   cur = cur || ink.last || chapters[0]; ink.last = cur;
   const bg = cur.dataset.bg;
   hdr.style.setProperty('--hdr-ink', cur.dataset.ink); hdr.style.setProperty('--hdr-bg', bg);
-  hdr.style.setProperty('--hdr-mark', ['#F7F2E8', '#ECE4D3'].includes(bg) ? '#028751' : (bg === '#028751' ? '#F7F2E8' : '#3DBE84'));
+  hdr.style.setProperty('--hdr-mark', ['#F4ECE1', '#F4ECE1'].includes(bg) ? '#7A2232' : (bg === '#7A2232' ? '#F4ECE1' : '#C9A35C'));
   hdr.classList.toggle('is-solid', !cur.classList.contains('hero') || scrollY > 40);
-  hdr.classList.toggle('on-em', bg === '#028751');
-  let topC = '#0B1A14'; for (const c of chapters) { const r = c.getBoundingClientRect(); if (r.top <= 1 && r.bottom > 1) topC = c.dataset.bg || topC; }
+  hdr.classList.toggle('on-em', bg === '#7A2232');
+  let topC = '#150E0A'; for (const c of chapters) { const r = c.getBoundingClientRect(); if (r.top <= 1 && r.bottom > 1) topC = c.dataset.bg || topC; }
   tbar.style.backgroundColor = topC;
   /* the page background takes the colour of whatever is just below the screen, so a not-yet-painted area never flashes dark */
   const yb = innerHeight * 1.15; let below = null;
@@ -928,7 +905,6 @@ if (window.gsap && window.ScrollTrigger) {
   tl.from('.hero .eyebrow', { y: 16, opacity: 0, duration: .7 }, .1)
     .from(mob() ? '.hero h1 .ln>span' : '.hero h1 .c', mob() ? { opacity: 0, y: 26, duration: .7, ease: 'power3.out', stagger: .12 } : { opacity: 0, scale: 1.6, yPercent: -20, duration: .55, ease: 'power3.out', stagger: .026, force3D: false }, .2)
     .from('#me img', { y: 80, opacity: 0, duration: 1.4, ease: 'power3.out' }, .3)
-    .from('.halo', { scale: .6, opacity: 0, duration: 1.6, ease: 'expo.out' }, .45)
     .from('.tag', { y: 30, opacity: 0, duration: .9, stagger: .15 }, 1)
     .from('.hero-sub,.hero-act', { y: 24, opacity: 0, duration: .8, stagger: .08 }, .8)
     .from('#stars', { opacity: 0, duration: 1.4 }, .2);
@@ -940,8 +916,8 @@ if (window.gsap && window.ScrollTrigger) {
     const panel = $('#panel');
     if (matchMedia('(pointer:fine)').matches) {
       const q = (t, p) => gsap.quickTo(t, p, { duration: 1, ease: 'power3.out' });
-      const mx = q('#me img', 'x'), hx = q('.halo', 'x'), hy = q('.halo', 'y'), sx = q('#stars', 'x'), sy = q('#stars', 'y');
-      panel.addEventListener('pointermove', e => { const r = panel.getBoundingClientRect(), dx = (e.clientX - r.left) / r.width - .5, dy = (e.clientY - r.top) / r.height - .5; mx(dx * -18); hx(dx * 30); hy(dy * 20); sx(dx * -24); sy(dy * -16); });
+      const mx = q('#me img', 'x'), sx = q('#stars', 'x'), sy = q('#stars', 'y');
+      panel.addEventListener('pointermove', e => { const r = panel.getBoundingClientRect(), dx = (e.clientX - r.left) / r.width - .5, dy = (e.clientY - r.top) / r.height - .5; mx(dx * -18); sx(dx * -24); sy(dy * -16); });
     }
   }
 
@@ -985,7 +961,7 @@ if (window.gsap && window.ScrollTrigger) {
     .to('#burst', { opacity: 1, duration: .5 }, 2.35)
     .to('#pain', { opacity: 0, duration: .3 }, 2.45)
     .to('#heal', { strokeDashoffset: 0, duration: 1.2 }, 2.5)
-    .to('.nd:not(.you)', { fill: '#D4AE6A', stroke: '#D4AE6A', stagger: { each: .03, from: 'end' }, duration: .3 }, 2.6)
+    .to('.nd:not(.you)', { fill: '#C9A35C', stroke: '#C9A35C', stagger: { each: .03, from: 'end' }, duration: .3 }, 2.6)
     .to('#burst', { opacity: .55, duration: .6 }, 3.2);
   if (!mob()) {
     rodTL.fromTo('.ph.p1', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: .4 }, .1)
